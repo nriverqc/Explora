@@ -1,0 +1,11 @@
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencias y despliegue local
+node_modules/
+.vercel
+
+# Archivo de referencia visual pesado (no necesario en el repositorio web)
+Mockup.pdf

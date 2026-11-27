@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explora experiencias y rutas auténticas en Barichara y Colombia de la mano de sus guías locales verificados. Precios en pesos colombianos (COP)." />
+  <title>Explorar experiencias — Próximamente | Explora Colombia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-explora.svg" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ========================================================================
+       HEADER / NAVEGACIÓN PRINCIPAL
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Explora Colombia - Inicio">
+        <svg class="brand-logo__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+        <span>explora</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Abrir menú de navegación" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Menú">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="explorar.html" class="nav-link is-active" aria-current="page">Explorar</a>
+        <a href="guia.html" class="nav-link">Guías locales</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#modal-hazte-guia" class="nav-action-link nav-action-link--primary">Hazte guía</a>
+        <a href="index.html#modal-login" class="nav-action-link">Iniciar sesión</a>
+        <a href="index.html#modal-registro" class="btn btn-outline btn-sm">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       VISTA ACTIVA: PRÓXIMAMENTE
+       ======================================================================== -->
+  <main id="contenido-principal" class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item breadcrumbs__current" aria-current="page">Explorar</li>
+      </ol>
+    </nav>
+
+    <section class="coming-soon-section" aria-labelledby="proximamente-explorar">
+      <div class="coming-soon-card">
+        <span class="coming-soon-card__icon" aria-hidden="true">
+          <svg class="icon icon-lg" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span class="eyebrow">MÓDULO DE EXPLORACIÓN</span>
+        <h1 id="proximamente-explorar" class="heading-2">Próximamente</h1>
+        <p class="text-secondary">
+          Estamos preparando el catálogo interactivo de experiencias y filtros por destino en Colombia. 
+        </p>
+        <div class="coming-soon-card__actions">
+          <a href="index.html" class="btn btn-primary">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CÓDIGO COMPLETO DE LA PANTALLA "EXPLORAR EXPERIENCIAS" (COMENTADO)
+         Descomentar este bloque cuando se desee activar la vista completa.
+         ======================================================================
+    <div class="page-header">
+      <h1 class="heading-1">Encuentra tu próxima experiencia</h1>
+      <p class="page-header__subtitle">Descubre Barichara de la mano de sus guías locales.</p>
+    </div>
+
+    <div class="search-bar-card">
+      <form action="explorar.html" method="get" class="search-bar-form" aria-label="Refinar búsqueda de experiencias">
+        <div class="form-group">
+          <label for="exp-destino" class="form-label">Destino</label>
+          <div class="input-wrapper">
+            <input type="text" id="exp-destino" name="destino" class="form-control" value="Barichara, Colombia" required />
+            <span class="input-icon-right" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="exp-fecha" class="form-label">Fecha</label>
+          <div class="input-wrapper">
+            <input type="text" id="exp-fecha" name="fecha" class="form-control" value="18 nov 2026" />
+            <span class="input-icon-right" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="exp-personas" class="form-label">Personas</label>
+          <div class="input-wrapper">
+            <select id="exp-personas" name="personas" class="form-control">
+              <option value="1">1 persona</option>
+              <option value="2" selected>2 personas</option>
+              <option value="3">3 personas</option>
+              <option value="4">4 personas</option>
+            </select>
+            <span class="input-icon-right" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="exp-categoria" class="form-label">Categoría</label>
+          <div class="input-wrapper">
+            <select id="exp-categoria" name="categoria" class="form-control">
+              <option value="todas" selected>Todas las categorías</option>
+              <option value="cultura">Cultura</option>
+              <option value="historia">Historia</option>
+              <option value="gastronomia">Gastronomía</option>
+              <option value="naturaleza">Naturaleza</option>
+              <option value="aventura">Aventura</option>
+            </select>
+            <span class="input-icon-right" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Buscar</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="explore-layout">
+      <aside class="filters-panel" aria-label="Filtros de experiencias">
+        <form action="explorar.html" method="get">
+          <div class="filters-panel__header">
+            <h2 class="heading-4">Filtros</h2>
+            <button type="reset" class="filters-panel__clear">Limpiar</button>
+          </div>
+
+          <div class="filter-block">
+            <label for="filtro-ubicacion" class="filter-block__title" style="display:block;">Ubicación</label>
+            <div class="input-wrapper">
+              <input type="text" id="filtro-ubicacion" name="ubicacion" class="form-control" value="Barichara, Colombia" />
+              <span class="input-icon-right" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h3 class="filter-block__title">Precio por persona</h3>
+            <div class="price-range-grid">
+              <div class="price-input-box">
+                <label for="precio-min">Mínimo</label>
+                <div class="price-stepper" id="precio-min">
+                  <span>$0</span>
+                  <span class="symbol">—</span>
+                </div>
+              </div>
+              <div class="price-input-box">
+                <label for="precio-max">Máximo</label>
+                <div class="price-stepper" id="precio-max">
+                  <span>$250.000</span>
+                  <span class="symbol">+</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-caption">Tarifas en COP (pesos colombianos). Antes de gastos de servicio.</p>
+          </div>
+
+          <div class="filter-block">
+            <h3 class="filter-block__title">Categoría</h3>
+            <label class="check-item"><input type="checkbox" name="cat" value="cultura" /><span>Cultura <span class="count">(8)</span></span></label>
+            <label class="check-item"><input type="checkbox" name="cat" value="historia" /><span>Historia <span class="count">(6)</span></span></label>
+            <label class="check-item"><input type="checkbox" name="cat" value="gastronomia" /><span>Gastronomía <span class="count">(4)</span></span></label>
+            <label class="check-item"><input type="checkbox" name="cat" value="naturaleza" /><span>Naturaleza <span class="count">(4)</span></span></label>
+            <label class="check-item"><input type="checkbox" name="cat" value="aventura" /><span>Aventura <span class="count">(2)</span></span></label>
+          </div>
+
+          <div class="filter-block">
+            <h3 class="filter-block__title">Duración</h3>
+            <label class="check-item"><input type="checkbox" name="duracion" value="menos-2" /><span>Menos de 2 horas</span></label>
+            <label class="check-item"><input type="checkbox" name="duracion" value="2-4" /><span>De 2 a 4 horas</span></label>
+            <label class="check-item"><input type="checkbox" name="duracion" value="mas-4" /><span>Más de 4 horas</span></label>
+          </div>
+
+          <div class="filter-block">
+            <h3 class="filter-block__title">Valoración</h3>
+            <label class="check-item"><input type="radio" name="valoracion" value="todas" checked /><span>Todas las valoraciones</span></label>
+            <label class="check-item"><input type="radio" name="valoracion" value="4.5" /><span>4,5 o más</span></label>
+            <label class="check-item"><input type="radio" name="valoracion" value="4.0" /><span>4,0 o más</span></label>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top: 0.75rem;">Aplicar filtros</button>
+        </form>
+      </aside>
+
+      <section aria-labelledby="resultados-heading">
+        <div class="results-topbar">
+          <div class="results-topbar__left">
+            <h2 id="resultados-heading" class="heading-3">24 experiencias en Barichara</h2>
+            <div>
+              <span class="chip-filter">Barichara, Colombia <a href="explorar.html" aria-label="Quitar filtro">×</a></span>
+            </div>
+          </div>
+
+          <div class="results-sort">
+            <label for="ordenar-por" class="form-label">Ordenar por</label>
+            <div class="input-wrapper">
+              <select id="ordenar-por" class="form-control">
+                <option value="recomendadas" selected>Recomendadas</option>
+                <option value="precio-asc">Precio: menor a mayor ($ COP)</option>
+                <option value="precio-desc">Precio: mayor a menor ($ COP)</option>
+                <option value="valoracion">Mejor valoradas</option>
+              </select>
+              <span class="input-icon-right" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-grid">
+          <article class="experience-card">
+            <a href="experiencia.html" class="experience-card__media">
+              <div class="media-placeholder" role="img" aria-label="Icono de imagen de experiencia">
+                <span class="media-placeholder__icon-wrap">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                </span>
+              </div>
+            </a>
+            <div class="experience-card__body">
+              <div class="experience-card__meta-top">
+                <span class="badge badge-category">Cultura</span>
+                <span class="experience-card__duration">3 h · A pie</span>
+              </div>
+              <h3 class="experience-card__title"><a href="experiencia.html">San Antonio y miradores al atardecer</a></h3>
+              <p class="experience-card__location">Barichara · San Antonio</p>
+              <a href="guia.html" class="experience-card__guide">
+                <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+                <span class="experience-card__guide-name">Lucía Martín</span>
+              </a>
+              <div class="experience-card__footer">
+                <div class="experience-card__price"><strong>$95.000 COP</strong> / persona</div>
+                <div class="experience-card__rating">★ 4,9 <span>(128)</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <a href="experiencia.html" class="experience-card__media">
+              <div class="media-placeholder" role="img" aria-label="Icono de imagen de experiencia">
+                <span class="media-placeholder__icon-wrap">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                </span>
+              </div>
+            </a>
+            <div class="experience-card__body">
+              <div class="experience-card__meta-top">
+                <span class="badge badge-category">Historia</span>
+                <span class="experience-card__duration">3 h · A pie</span>
+              </div>
+              <h3 class="experience-card__title"><a href="experiencia.html">Claustros coloniales, historia entre patios</a></h3>
+              <p class="experience-card__location">Barichara · Centro Histórico</p>
+              <a href="guia.html" class="experience-card__guide">
+                <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+                <span class="experience-card__guide-name">Carlos Ruiz</span>
+              </a>
+              <div class="experience-card__footer">
+                <div class="experience-card__price"><strong>$135.000 COP</strong> / persona</div>
+                <div class="experience-card__rating">★ 4,8 <span>(96)</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <a href="experiencia.html" class="experience-card__media">
+              <div class="media-placeholder" role="img" aria-label="Icono de imagen de experiencia">
+                <span class="media-placeholder__icon-wrap">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                </span>
+              </div>
+            </a>
+            <div class="experience-card__body">
+              <div class="experience-card__meta-top">
+                <span class="badge badge-category">Gastronomía</span>
+                <span class="experience-card__duration">2,5 h · A pie</span>
+              </div>
+              <h3 class="experience-card__title"><a href="experiencia.html">Sabores de Barichara: ruta de bocados</a></h3>
+              <p class="experience-card__location">Barichara · Centro</p>
+              <a href="guia.html" class="experience-card__guide">
+                <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+                <span class="experience-card__guide-name">Elena Torres</span>
+              </a>
+              <div class="experience-card__footer">
+                <div class="experience-card__price"><strong>$115.000 COP</strong> / persona</div>
+                <div class="experience-card__rating">★ 4,9 <span>(64)</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <a href="experiencia.html" class="experience-card__media">
+              <div class="media-placeholder" role="img" aria-label="Icono de imagen de experiencia">
+                <span class="media-placeholder__icon-wrap">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                </span>
+              </div>
+            </a>
+            <div class="experience-card__body">
+              <div class="experience-card__meta-top">
+                <span class="badge badge-category">Cultura</span>
+                <span class="experience-card__duration">2 h · A pie</span>
+              </div>
+              <h3 class="experience-card__title"><a href="experiencia.html">Guane: talleres de piedra y tradición</a></h3>
+              <p class="experience-card__location">Barichara · Camino a Guane</p>
+              <a href="guia.html" class="experience-card__guide">
+                <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+                <span class="experience-card__guide-name">Lucía Martín</span>
+              </a>
+              <div class="experience-card__footer">
+                <div class="experience-card__price"><strong>$88.000 COP</strong> / persona</div>
+                <div class="experience-card__rating">★ 4,8 <span>(54)</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <a href="experiencia.html" class="experience-card__media">
+              <div class="media-placeholder" role="img" aria-label="Icono de imagen de experiencia">
+                <span class="media-placeholder__icon-wrap">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                </span>
+              </div>
+            </a>
+            <div class="experience-card__body">
+              <div class="experience-card__meta-top">
+                <span class="badge badge-category">Naturaleza</span>
+                <span class="experience-card__duration">5 h · A pie</span>
+              </div>
+              <h3 class="experience-card__title"><a href="experiencia.html">Senderos de la Serranía y cañón</a></h3>
+              <p class="experience-card__location">Barichara · Camino Real</p>
+              <a href="guia.html" class="experience-card__guide">
+                <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+                <span class="experience-card__guide-name">Pablo Vega</span>
+              </a>
+              <div class="experience-card__footer">
+                <div class="experience-card__price"><strong>$150.000 COP</strong> / persona</div>
+                <div class="experience-card__rating">★ 4,9 <span>(72)</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <a href="experiencia.html" class="experience-card__media">
+              <div class="media-placeholder" role="img" aria-label="Icono de imagen de experiencia">
+                <span class="media-placeholder__icon-wrap">
+                  <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                </span>
+              </div>
+            </a>
+            <div class="experience-card__body">
+              <div class="experience-card__meta-top">
+                <span class="badge badge-category">Historia</span>
+                <span class="experience-card__duration">2 h · A pie</span>
+              </div>
+              <h3 class="experience-card__title"><a href="experiencia.html">Barichara esencial a pie</a></h3>
+              <p class="experience-card__location">Barichara · Centro</p>
+              <a href="guia.html" class="experience-card__guide">
+                <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+                <span class="experience-card__guide-name">Lucía Martín</span>
+              </a>
+              <div class="experience-card__footer">
+                <div class="experience-card__price"><strong>$78.000 COP</strong> / persona</div>
+                <div class="experience-card__rating">★ 4,8 <span>(87)</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="pagination-bar" aria-label="Paginación de resultados">
+          <span class="text-caption">Mostrando 1–6 de 24 experiencias</span>
+          <nav class="pagination-controls" aria-label="Páginas">
+            <a href="#pagina-1" class="page-btn">Anterior</a>
+            <a href="#pagina-1" class="page-btn is-active" aria-current="page">1</a>
+            <a href="#pagina-2" class="page-btn">2</a>
+            <a href="#pagina-3" class="page-btn">3</a>
+            <a href="#pagina-4" class="page-btn">4</a>
+            <a href="#pagina-2" class="page-btn">Siguiente</a>
+          </nav>
+        </div>
+      </section>
+    </div>
+    ====================================================================== -->
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-brand__logo">explora</a>
+          <p class="text-secondary">
+            Descubre cada destino con quienes mejor lo conocen.<br />
+            Experiencias locales, a tu ritmo.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Descubre</h4>
+          <ul class="footer-col__list">
+            <li><a href="explorar.html">Destinos</a></li>
+            <li><a href="explorar.html">Experiencias</a></li>
+            <li><a href="guia.html">Guías locales</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Para guías</h4>
+          <ul class="footer-col__list">
+            <li><a href="index.html#modal-hazte-guia">Publica tu experiencia</a></li>
+            <li><a href="index.html#modal-hazte-guia">Centro de ayuda</a></li>
+            <li><a href="index.html#modal-login">Acceso al dashboard</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Explora</h4>
+          <ul class="footer-col__list">
+            <li><a href="guia.html">Sobre nosotros</a></li>
+            <li><a href="guia.html">Contacto</a></li>
+            <li><a href="experiencia.html">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Explora Colombia. Todos los derechos reservados.</span>
+        <div class="footer-bottom__links">
+          <a href="#">Privacidad</a>
+          <span>·</span>
+          <a href="#">Términos</a>
+          <span>·</span>
+          <strong>Español (Colombia) / COP ($)</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Completa tu reserva en Explora Colombia. Tarifas transparentes en pesos colombianos (COP)." />
+  <title>Completa tu reserva — Próximamente | Explora Colombia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-explora.svg" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ========================================================================
+       HEADER / NAVEGACIÓN PRINCIPAL
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Explora Colombia - Inicio">
+        <svg class="brand-logo__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+        <span>explora</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Abrir menú de navegación" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Menú">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="explorar.html" class="nav-link">Explorar</a>
+        <a href="guia.html" class="nav-link">Guías locales</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#modal-hazte-guia" class="nav-action-link nav-action-link--primary">Hazte guía</a>
+        <a href="index.html#modal-login" class="nav-action-link">Iniciar sesión</a>
+        <a href="index.html#modal-registro" class="btn btn-outline btn-sm">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       VISTA ACTIVA: PRÓXIMAMENTE
+       ======================================================================== -->
+  <main id="contenido-principal" class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item breadcrumbs__current" aria-current="page">Reserva</li>
+      </ol>
+    </nav>
+
+    <section class="coming-soon-section" aria-labelledby="proximamente-reserva">
+      <div class="coming-soon-card">
+        <span class="coming-soon-card__icon" aria-hidden="true">
+          <svg class="icon icon-lg" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+        </span>
+        <span class="eyebrow">GESTIÓN DE RESERVAS</span>
+        <h1 id="proximamente-reserva" class="heading-2">Próximamente</h1>
+        <p class="text-secondary">
+          El módulo de reserva paso a paso, selección de calendario y confirmación de cupos estará habilitado próximamente. 
+        </p>
+        <div class="coming-soon-card__actions">
+          <a href="index.html" class="btn btn-primary">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CÓDIGO COMPLETO DE LA PANTALLA "COMPLETA TU RESERVA" (COMENTADO)
+         Descomentar este bloque cuando se desee activar la vista completa.
+         ======================================================================
+    <div class="page-header">
+      <h1 class="heading-1">Completa tu reserva</h1>
+      <p class="page-header__subtitle">Elige los detalles y revisa el resumen antes de confirmar.</p>
+    </div>
+
+    <div class="stepper-bar" role="list" aria-label="Progreso de la reserva">
+      <div class="stepper-item stepper-item--done" role="listitem">
+        <span class="stepper-item__badge" aria-hidden="true">✓</span>
+        <span>Experiencia seleccionada</span>
+      </div>
+      <div class="stepper-item stepper-item--active" role="listitem" aria-current="step">
+        <span class="stepper-item__badge">2</span>
+        <span>Datos de la reserva</span>
+      </div>
+      <div class="stepper-item" role="listitem">
+        <span class="stepper-item__badge">3</span>
+        <span>Confirmación</span>
+      </div>
+    </div>
+
+    <form id="form-reserva" action="#" method="get" class="checkout-layout">
+      <div>
+        <section class="checkout-step-card">
+          <div class="checkout-step-header">
+            <span class="step-number-pill">1</span>
+            <h2 class="heading-3">Elige fecha y horario</h2>
+          </div>
+
+          <div class="datetime-picker-grid">
+            <div class="calendar-widget">
+              <div class="calendar-header">
+                <button type="button" class="calendar-nav-btn">‹</button>
+                <span>Noviembre 2026</span>
+                <button type="button" class="calendar-nav-btn">›</button>
+              </div>
+              <div class="calendar-grid">
+                <span class="calendar-weekday">L</span><span class="calendar-weekday">M</span><span class="calendar-weekday">X</span><span class="calendar-weekday">J</span><span class="calendar-weekday">V</span><span class="calendar-weekday">S</span><span class="calendar-weekday">D</span>
+                <span></span><span></span><span></span><span></span><span></span><span></span><span class="calendar-day">1</span>
+                <span class="calendar-day">2</span><span class="calendar-day">3</span><span class="calendar-day">4</span><span class="calendar-day">5</span><span class="calendar-day">6</span><span class="calendar-day">7</span><span class="calendar-day">8</span>
+                <span class="calendar-day">9</span><span class="calendar-day">10</span><span class="calendar-day">11</span><span class="calendar-day">12</span><span class="calendar-day">13</span><span class="calendar-day">14</span><span class="calendar-day">15</span>
+                <span class="calendar-day">16</span><span class="calendar-day">17</span><span class="calendar-day is-selected">18</span><span class="calendar-day">19</span><span class="calendar-day">20</span><span class="calendar-day">21</span><span class="calendar-day">22</span>
+                <span class="calendar-day">23</span><span class="calendar-day">24</span><span class="calendar-day">25</span><span class="calendar-day">26</span><span class="calendar-day">27</span><span class="calendar-day">28</span><span class="calendar-day">29</span>
+                <span class="calendar-day">30</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 style="font-size: var(--text-secondary); font-weight: 700; margin-bottom: 0.25rem;">Miércoles, 18 de noviembre</h3>
+              <p class="text-caption">Hora local de Colombia (COT). El recorrido dura 3 horas.</p>
+              <div class="timeslots-list">
+                <label class="timeslot-option"><input type="radio" name="horario" value="16:00-19:00" /><span class="timeslot-box"><span>16:00 – 19:00</span></span></label>
+                <label class="timeslot-option"><input type="radio" name="horario" value="17:00-20:00" checked /><span class="timeslot-box"><span>17:00 – 20:00</span><span>✓</span></span></label>
+                <label class="timeslot-option"><input type="radio" name="horario" value="18:00-21:00" /><span class="timeslot-box"><span>18:00 – 21:00</span></span></label>
+              </div>
+              <span class="badge badge-verified">6 plazas disponibles a las 17:00</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="checkout-step-card">
+          <div class="checkout-step-header">
+            <span class="step-number-pill">2</span>
+            <h2 class="heading-3">¿Cuántas personas vienen?</h2>
+          </div>
+          <div class="pax-selector-row">
+            <div>
+              <h3 style="font-size: var(--text-secondary); font-weight: 700;">Adultos · $95.000 COP por persona</h3>
+              <p class="text-caption">Mayores de 12 años · Máximo 8 por grupo</p>
+            </div>
+            <div class="qty-control">
+              <span class="qty-btn">−</span>
+              <span class="qty-value">2</span>
+              <span class="qty-btn">+</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="checkout-step-card">
+          <div class="checkout-step-header" style="margin-bottom: 0.35rem;">
+            <span class="step-number-pill">3</span>
+            <h2 class="heading-3">Tus datos de contacto</h2>
+          </div>
+          <p class="text-secondary">Enviaremos los detalles y el punto de encuentro a este correo.</p>
+          <div class="contact-form-grid">
+            <div class="form-group">
+              <label for="contacto-nombre" class="form-label">Nombre <span class="required-mark">*</span></label>
+              <input type="text" id="contacto-nombre" name="nombre" class="form-control" value="Ana" required />
+            </div>
+            <div class="form-group">
+              <label for="contacto-apellidos" class="form-label">Apellidos <span class="required-mark">*</span></label>
+              <input type="text" id="contacto-apellidos" name="apellidos" class="form-control" value="Torres" required />
+            </div>
+            <div class="form-group full-span">
+              <label for="contacto-email" class="form-label">Correo electrónico <span class="required-mark">*</span></label>
+              <input type="email" id="contacto-email" name="email" class="form-control" value="ana.torres@ejemplo.com" required />
+            </div>
+            <div class="form-group full-span">
+              <label for="contacto-telefono" class="form-label">Teléfono (opcional)</label>
+              <input type="tel" id="contacto-telefono" name="telefono" class="form-control" value="+57 300 123 4567" />
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="checkout-summary-card">
+        <h2 class="heading-3">Tu experiencia</h2>
+        <div class="media-placeholder" style="height: 148px; border-radius: var(--radius-lg); margin: 0.85rem 0 1rem;">
+          <span class="media-placeholder__icon-wrap">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          </span>
+        </div>
+        <h3 class="heading-4" style="margin-bottom: 0.25rem;">San Antonio y miradores al atardecer</h3>
+        <p class="text-caption" style="margin-bottom: 0.5rem;">Barichara, Colombia · Recorrido a pie · 3 horas</p>
+        <div style="display: flex; align-items: center; gap: 0.55rem; margin-top: 0.5rem;">
+          <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
+          <span class="text-caption" style="font-weight: 600;">Con Lucía Martín · Verificada</span>
+        </div>
+        <div class="price-breakdown">
+          <div class="price-row"><span>$95.000 COP × 2 personas</span><span>$190.000 COP</span></div>
+          <div class="price-row"><span>Gastos de servicio</span><span>$19.000 COP</span></div>
+          <div class="price-row price-row--total"><span>Total (COP)</span><span class="total-amount">$209.000 COP</span></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1rem;">Confirmar reserva · $209.000 COP</button>
+      </aside>
+    </form>
+    ====================================================================== -->
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-brand__logo">explora</a>
+          <p class="text-secondary">
+            Descubre cada destino con quienes mejor lo conocen.<br />
+            Experiencias locales, a tu ritmo.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Descubre</h4>
+          <ul class="footer-col__list">
+            <li><a href="explorar.html">Destinos</a></li>
+            <li><a href="explorar.html">Experiencias</a></li>
+            <li><a href="guia.html">Guías locales</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Para guías</h4>
+          <ul class="footer-col__list">
+            <li><a href="index.html#modal-hazte-guia">Publica tu experiencia</a></li>
+            <li><a href="index.html#modal-hazte-guia">Centro de ayuda</a></li>
+            <li><a href="index.html#modal-login">Acceso al dashboard</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Explora</h4>
+          <ul class="footer-col__list">
+            <li><a href="guia.html">Sobre nosotros</a></li>
+            <li><a href="guia.html">Contacto</a></li>
+            <li><a href="experiencia.html">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Explora Colombia. Todos los derechos reservados.</span>
+        <div class="footer-bottom__links">
+          <a href="#">Privacidad</a>
+          <span>·</span>
+          <a href="#">Términos</a>
+          <span>·</span>
+          <strong>Español (Colombia) / COP ($)</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,996 @@
+/* ==========================================================================
+   EXPLORA — RESET, ACCESIBILIDAD Y COMPONENTES REUTILIZABLES (MINI UI KIT)
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--color-text-main);
+  background-color: var(--color-bg-alt);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Accesibilidad: Enlace para saltar al contenido (Heurística 7 y A11y) */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--space-4);
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  font-weight: var(--weight-semibold);
+  z-index: 9999;
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--space-3);
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+/* Utilidades de Tipografía */
+.heading-display {
+  font-family: var(--font-secondary);
+  font-size: var(--text-display);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.025em;
+  color: var(--color-text-main);
+}
+
+.heading-1 {
+  font-family: var(--font-secondary);
+  font-size: var(--text-h1);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.02em;
+  color: var(--color-text-main);
+}
+
+.heading-2 {
+  font-family: var(--font-secondary);
+  font-size: var(--text-h2);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  letter-spacing: -0.015em;
+  color: var(--color-text-main);
+}
+
+.heading-3 {
+  font-family: var(--font-secondary);
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  letter-spacing: -0.01em;
+  color: var(--color-text-main);
+}
+
+.heading-4 {
+  font-family: var(--font-primary);
+  font-size: var(--text-h4);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  color: var(--color-text-main);
+}
+
+.text-body {
+  font-size: var(--text-body);
+  color: var(--color-text-main);
+}
+
+.text-secondary {
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+}
+
+.text-caption {
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+}
+
+.eyebrow {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   ICONOS LUCIDE / FEATHER (Consistentes: stroke-width 1.8, round caps)
+   ========================================================================== */
+.icon {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  flex-shrink: 0;
+}
+
+.icon-sm {
+  width: 15px;
+  height: 15px;
+}
+
+.icon-lg {
+  width: 22px;
+  height: 22px;
+}
+
+.icon-star {
+  color: var(--color-secondary);
+}
+
+.icon-star-filled {
+  color: var(--color-secondary);
+  fill: var(--color-secondary);
+}
+
+/* ==========================================================================
+   BOTONES (Primario, Secundario, Outline, Ghost, Danger + Estados)
+   Radio estricto: 8px (--radius-md), altura 44-48px
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--input-height);
+  padding: 0.625rem 1.25rem;
+  font-family: var(--font-primary);
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  user-select: none;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+.btn:active:not(:disabled):not(.is-disabled) {
+  transform: translateY(1px);
+}
+
+/* 1. Botón Primario (#176B55) */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.btn-primary:active:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-primary-active);
+  border-color: var(--color-primary-active);
+}
+
+/* 2. Botón Secundario (#E8A44A) */
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-text-main);
+  border-color: var(--color-secondary);
+}
+
+.btn-secondary:hover:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-secondary-hover);
+  border-color: var(--color-secondary-hover);
+}
+
+.btn-secondary:active:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-secondary-active);
+  border-color: var(--color-secondary-active);
+}
+
+/* 3. Botón Outline */
+.btn-outline {
+  background-color: var(--color-surface);
+  color: var(--color-text-main);
+  border-color: var(--color-border);
+}
+
+.btn-outline:hover:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-bg);
+  border-color: var(--color-border-hover);
+}
+
+.btn-outline:active:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-border);
+}
+
+/* 4. Botón Ghost */
+.btn-ghost {
+  background-color: transparent;
+  color: var(--color-text-main);
+  border-color: transparent;
+}
+
+.btn-ghost:hover:not(:disabled):not(.is-disabled) {
+  background-color: rgba(23, 107, 85, 0.08);
+  color: var(--color-primary);
+}
+
+.btn-ghost:active:not(:disabled):not(.is-disabled) {
+  background-color: rgba(23, 107, 85, 0.14);
+}
+
+/* 5. Botón Danger */
+.btn-danger {
+  background-color: var(--color-error-bg);
+  color: var(--color-error-text);
+  border-color: var(--color-error-border);
+}
+
+.btn-danger:hover:not(:disabled):not(.is-disabled) {
+  background-color: var(--color-danger);
+  color: var(--color-text-inverse);
+  border-color: var(--color-danger);
+}
+
+/* Tamaños de botón */
+.btn-sm {
+  min-height: 38px;
+  padding: 0.45rem 0.9rem;
+  font-size: var(--text-secondary);
+}
+
+.btn-lg {
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  font-size: var(--text-body);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Estado Deshabilitado */
+.btn:disabled,
+.btn.is-disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   FORMULARIOS E INPUTS (44-48px, radios de 8px, validaciones HTML5)
+   ========================================================================== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.form-label {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-main);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.form-label .required-mark {
+  color: var(--color-primary);
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-control {
+  width: 100%;
+  height: var(--input-height);
+  padding: 0 2.5rem 0 0.875rem;
+  font-size: var(--text-secondary);
+  color: var(--color-text-main);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background-color var(--transition-fast);
+  appearance: none;
+}
+
+.form-control::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 1;
+}
+
+.form-control:hover:not(:disabled) {
+  border-color: var(--color-border-hover);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+  box-shadow: var(--shadow-focus);
+}
+
+.form-control:disabled {
+  background-color: var(--color-bg);
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+}
+
+/* Validación nativa HTML5 cuando el usuario ha interactuado (:user-invalid) */
+.form-control:user-invalid {
+  border-color: var(--color-danger);
+  background-color: #FFF9F8;
+}
+
+.form-control:user-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(201, 53, 43, 0.18);
+}
+
+.field-error-msg {
+  display: none;
+  font-size: var(--text-caption);
+  color: var(--color-error-text);
+  margin-top: 0.15rem;
+}
+
+.form-control:user-invalid ~ .field-error-msg {
+  display: block;
+}
+
+.input-icon-right {
+  position: absolute;
+  right: 0.875rem;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+/* Checkboxes y Radios personalizados */
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: var(--text-secondary);
+  color: var(--color-text-main);
+  cursor: pointer;
+  user-select: none;
+  padding: 0.25rem 0;
+}
+
+.check-item input[type="checkbox"],
+.check-item input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.check-item .count {
+  color: var(--color-text-secondary);
+}
+
+/* ==========================================================================
+   BADGES, PILLS Y CHIPS
+   ========================================================================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  border-radius: var(--radius-full);
+  line-height: 1.2;
+}
+
+.badge-category {
+  background-color: var(--color-success-bg);
+  color: var(--color-primary);
+}
+
+.badge-verified {
+  background-color: var(--color-success-bg);
+  color: var(--color-primary);
+}
+
+.badge-warning {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning-text);
+}
+
+.badge-error {
+  background-color: var(--color-error-bg);
+  color: var(--color-error-text);
+}
+
+.badge-time {
+  background-color: var(--color-success-bg);
+  color: var(--color-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.55rem;
+  font-weight: var(--weight-bold);
+  font-size: var(--text-caption);
+}
+
+.chip-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  background-color: var(--color-success-bg);
+  color: var(--color-primary);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  border-radius: var(--radius-full);
+}
+
+.chip-filter a,
+.chip-filter button {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-weight: var(--weight-bold);
+  display: inline-flex;
+  align-items: center;
+}
+
+/* ==========================================================================
+   ALERTAS Y ESTADOS DEL SISTEMA (Heurísticas de Nielsen 1, 5, 9)
+   ========================================================================== */
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: var(--text-secondary);
+  line-height: 1.45;
+  border: 1px solid transparent;
+}
+
+.alert-success {
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+  border-color: var(--color-success-border);
+}
+
+.alert-warning {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning-text);
+  border-color: var(--color-warning-border);
+}
+
+.alert-error {
+  background-color: var(--color-error-bg);
+  color: var(--color-error-text);
+  border-color: var(--color-error-border);
+}
+
+/* ==========================================================================
+   CARDS: DESTINOS, EXPERIENCIAS Y GUÍAS (Fieles al PDF)
+   ========================================================================== */
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition:
+    transform var(--transition-normal),
+    box-shadow var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-hover);
+}
+
+/* Card de Destino Popular */
+.destination-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.destination-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.destination-card__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--color-bg);
+}
+
+.destination-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+.destination-card:hover .destination-card__media img {
+  transform: scale(1.04);
+}
+
+.destination-card__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.95rem 1.15rem;
+  gap: var(--space-2);
+}
+
+.destination-card__title {
+  font-family: var(--font-secondary);
+  font-size: 1.0625rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-main);
+}
+
+.destination-card__count {
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+/* Card de Experiencia */
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  height: 100%;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.experience-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.experience-card__media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--color-bg);
+  position: relative;
+}
+
+.experience-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+.experience-card:hover .experience-card__media img {
+  transform: scale(1.04);
+}
+
+.experience-card__body {
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.experience-card__meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: 0.65rem;
+}
+
+.experience-card__duration {
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+}
+
+.experience-card__title {
+  font-family: var(--font-secondary);
+  font-size: 1.0625rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-main);
+  line-height: 1.35;
+  margin-bottom: 0.4rem;
+}
+
+.experience-card__title a:hover {
+  color: var(--color-primary);
+}
+
+.experience-card__location {
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+  margin-bottom: 0.9rem;
+}
+
+.experience-card__guide {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: auto;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.experience-card__guide-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.experience-card__guide-name {
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-main);
+}
+
+.experience-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.85rem;
+  gap: var(--space-2);
+}
+
+.experience-card__price {
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+}
+
+.experience-card__price strong {
+  font-size: 1.0625rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-primary);
+}
+
+.experience-card__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-main);
+}
+
+.experience-card__rating span {
+  font-weight: var(--weight-medium);
+  color: var(--color-text-secondary);
+}
+
+/* Card de Guía Local (Horizontal en Home) */
+.guide-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.guide-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.guide-card__avatar {
+  width: 74px;
+  height: 74px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.guide-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.guide-card__name {
+  font-family: var(--font-secondary);
+  font-size: 1.0625rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-text-main);
+}
+
+.guide-card__specialty {
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.guide-card__rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-main);
+  margin: 0.1rem 0 0.25rem;
+}
+
+/* ==========================================================================
+   MODALES Y PANELES SIMULADOS EN CSS PURO (:target y <details>)
+   ========================================================================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(38, 51, 46, 0.55);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--transition-normal), visibility var(--transition-normal);
+}
+
+.modal-overlay:target {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal-dialog {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  max-width: 560px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: var(--space-6);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+.modal-dialog--lg {
+  max-width: 820px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  flex-shrink: 0;
+}
+
+.modal-close:hover {
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+}
+
+/* Skeleton / Estado de carga visual */
+@keyframes pulse-skeleton {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+.skeleton-line {
+  height: 12px;
+  background-color: var(--color-border);
+  border-radius: var(--radius-sm);
+  animation: pulse-skeleton 1.6s infinite ease-in-out;
+}
+
+/* ==========================================================================
+   PLACEHOLDERS CON ICONOS (IMÁGENES Y AVATARES DE PERFIL DE GUÍA)
+   ========================================================================== */
+.media-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--color-primary);
+  padding: 1rem;
+  text-align: center;
+  transition: background-color var(--transition-fast);
+}
+
+.media-placeholder--hero {
+  min-height: 310px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  background-color: var(--color-surface);
+}
+
+.media-placeholder__icon-wrap {
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-success-bg);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-placeholder__label {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-secondary);
+}
+
+/* Placeholder de Avatar / Perfil de Guía con icono */
+.avatar-placeholder {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar-placeholder--lg {
+  width: 74px;
+  height: 74px;
+}
+
+.avatar-placeholder--xl {
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-xl);
+}
+
+/* ==========================================================================
+   SECCIÓN "PRÓXIMAMENTE" PARA APARTADOS EN DESARROLLO
+   ========================================================================== */
+.coming-soon-section {
+  padding: 4.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coming-soon-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  padding: 3rem 2.25rem;
+  max-width: 580px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.coming-soon-card__icon {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-success-bg);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.25rem;
+}
+
+.coming-soon-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+

@@ -1,0 +1,386 @@
+/* ==========================================================================
+   EXPLORA — LAYOUT, NAVBAR, BUSCADOR, BREADCRUMBS Y FOOTER
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+main {
+  flex: 1;
+}
+
+/* ==========================================================================
+   HEADER / NAVEGACIÓN PRINCIPAL
+   ========================================================================== */
+.site-header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 74px;
+  gap: var(--space-4);
+}
+
+/* Logo Explora */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-secondary);
+  font-size: 1.5rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+}
+
+.brand-logo__icon {
+  width: 28px;
+  height: 28px;
+  color: var(--color-primary);
+}
+
+/* Links centrales */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.nav-link {
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-secondary);
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color var(--transition-fast);
+}
+
+.nav-link:hover {
+  color: var(--color-text-main);
+}
+
+.nav-link.is-active {
+  color: var(--color-primary);
+  font-weight: var(--weight-semibold);
+}
+
+.nav-link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  background-color: var(--color-primary);
+  border-radius: 2px;
+}
+
+/* Acciones derechas */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav-action-link {
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-main);
+}
+
+.nav-action-link--primary {
+  color: var(--color-primary);
+}
+
+.nav-action-link:hover {
+  color: var(--color-primary);
+}
+
+/* Menú móvil sin JS (Checkbox toggle) */
+.nav-toggle-input {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  color: var(--color-text-main);
+}
+
+/* ==========================================================================
+   BREADCRUMBS (Migas de pan - Heurística 1: Visibilidad del estado del sistema)
+   ========================================================================== */
+.breadcrumbs {
+  padding: 1.35rem 0 0.75rem;
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+}
+
+.breadcrumbs__list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.breadcrumbs__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.breadcrumbs__item a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.breadcrumbs__current {
+  color: var(--color-text-main);
+  font-weight: var(--weight-medium);
+}
+
+/* ==========================================================================
+   BARRA DE BÚSQUEDA HORIZONTAL (Home y Explorar)
+   ========================================================================== */
+.search-bar-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 1.15rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.search-bar-form {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr 1.15fr auto;
+  gap: 0.9rem;
+  align-items: end;
+}
+
+/* ==========================================================================
+   SECCIONES Y CABECERAS DE SECCIÓN
+   ========================================================================== */
+.section {
+  padding: 3.25rem 0;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: 1.75rem;
+}
+
+.section-header__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* Grids Principales */
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+/* ==========================================================================
+   FOOTER (Fiel al PDF)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--color-footer-bg);
+  border-top: 1px solid var(--color-border);
+  padding: 3.5rem 0 2rem;
+  margin-top: 4rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(38, 51, 46, 0.08);
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 320px;
+}
+
+.footer-brand__logo {
+  font-family: var(--font-secondary);
+  font-size: 1.4rem;
+  font-weight: var(--weight-bold);
+  color: var(--color-primary);
+}
+
+.footer-col__title {
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-main);
+  margin-bottom: 0.9rem;
+}
+
+.footer-col__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-col__list a {
+  font-size: var(--text-secondary);
+  color: var(--color-text-secondary);
+}
+
+.footer-col__list a:hover {
+  color: var(--color-primary);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.footer-bottom__links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.footer-bottom__links a:hover {
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT (Tablet y Móvil)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .search-bar-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-bar-form .btn {
+    grid-column: 1 / -1;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    min-height: 64px;
+    padding: 0.5rem 0;
+  }
+
+  .nav-toggle-label {
+    display: inline-flex;
+  }
+
+  .nav-links,
+  .nav-actions {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .nav-toggle-input:checked ~ .nav-links,
+  .nav-toggle-input:checked ~ .nav-actions {
+    display: flex;
+  }
+
+  .nav-actions .btn {
+    width: 100%;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-bar-form {
+    grid-template-columns: 1fr;
+  }
+
+  /* En móvil: carrusel horizontal táctil para tarjetas de destinos y guías para evitar páginas interminables */
+  .mobile-carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1rem;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .mobile-carousel > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+
+  .grid-3:not(.mobile-carousel),
+  .grid-4:not(.mobile-carousel) {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

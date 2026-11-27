@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Detalle de experiencia turística en Barichara, Colombia. Reserva en pesos colombianos (COP)." />
+  <title>Detalle de experiencia — Próximamente | Explora Colombia</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo-explora.svg" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ========================================================================
+       HEADER / NAVEGACIÓN PRINCIPAL
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Explora Colombia - Inicio">
+        <svg class="brand-logo__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+        <span>explora</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Abrir menú de navegación" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Menú">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="explorar.html" class="nav-link is-active" aria-current="page">Explorar</a>
+        <a href="guia.html" class="nav-link">Guías locales</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#modal-hazte-guia" class="nav-action-link nav-action-link--primary">Hazte guía</a>
+        <a href="index.html#modal-login" class="nav-action-link">Iniciar sesión</a>
+        <a href="index.html#modal-registro" class="btn btn-outline btn-sm">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       VISTA ACTIVA: PRÓXIMAMENTE
+       ======================================================================== -->
+  <main id="contenido-principal" class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item"><a href="explorar.html">Explorar</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item breadcrumbs__current" aria-current="page">Detalle de experiencia</li>
+      </ol>
+    </nav>
+
+    <section class="coming-soon-section" aria-labelledby="proximamente-experiencia">
+      <div class="coming-soon-card">
+        <span class="coming-soon-card__icon" aria-hidden="true">
+          <svg class="icon icon-lg" viewBox="0 0 24 24">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </span>
+        <span class="eyebrow">DETALLE DE RUTA</span>
+        <h1 id="proximamente-experiencia" class="heading-2">Próximamente</h1>
+        <p class="text-secondary">
+          La ficha detallada de esta experiencia cultural, su itinerario paso a paso y el selector de cupos estarán habilitados próximamente.
+        </p>
+        <div class="coming-soon-card__actions">
+          <a href="index.html" class="btn btn-primary">Volver al inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CÓDIGO COMPLETO DE LA PANTALLA "DETALLE DE EXPERIENCIA" (COMENTADO)
+         Descomentar este bloque cuando se desee activar la vista completa.
+         ======================================================================
+    <div class="exp-header">
+      <div>
+        <h1 class="heading-1">San Antonio y miradores al atardecer</h1>
+        <div class="exp-header__meta">
+          <span style="display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; color: var(--color-text-main);">
+            ★ 4,9 · 128 reseñas
+          </span>
+          <span>Barichara, Colombia · Barrio San Antonio</span>
+          <span class="badge badge-category">Cultura</span>
+        </div>
+      </div>
+
+      <div class="exp-header__actions">
+        <a href="#modal-compartir" class="btn btn-outline btn-sm">Compartir</a>
+        <a href="#modal-guardado" class="btn btn-outline btn-sm">Guardar</a>
+      </div>
+    </div>
+
+    <section class="bento-gallery" aria-label="Galería de iconos de la experiencia">
+      <div class="bento-item bento-item--main">
+        <div class="media-placeholder" role="img" aria-label="Icono de imagen principal">
+          <span class="media-placeholder__icon-wrap">
+            <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          </span>
+        </div>
+      </div>
+      <div class="bento-item">
+        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
+      </div>
+      <div class="bento-item">
+        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
+      </div>
+      <div class="bento-item">
+        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
+      </div>
+      <div class="bento-item">
+        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
+        <a href="#modal-galeria" class="bento-gallery__btn">Ver las 8 imágenes</a>
+      </div>
+    </section>
+
+    <div class="detail-layout">
+      <div>
+        <div class="quick-facts-bar">
+          <div class="quick-fact"><span class="quick-fact__label">Duración</span><span class="quick-fact__value">3 horas</span></div>
+          <div class="quick-fact"><span class="quick-fact__label">Recorrido</span><span class="quick-fact__value">A pie · 3 km</span></div>
+          <div class="quick-fact"><span class="quick-fact__label">Grupo</span><span class="quick-fact__value">Máx. 8 personas</span></div>
+          <div class="quick-fact"><span class="quick-fact__label">Idioma</span><span class="quick-fact__value">Español</span></div>
+        </div>
+
+        <section class="detail-block">
+          <h2 class="heading-3">Una mirada local a San Antonio</h2>
+          <p class="text-secondary">
+            Recorre las calles empedradas del barrio más tradicional de Barichara con Lucía, guía local e historiadora. Descubre sus solares floridos, capillas y rincones cotidianos antes de contemplar el cañón y los tejados de tapia pisada desde los miradores al caer la tarde.
+          </p>
+        </section>
+
+        <section class="detail-block">
+          <h2 class="heading-3">Tu recorrido, paso a paso</h2>
+          <div class="itinerary-list">
+            <div class="itinerary-step"><span class="badge-time">17:00</span><div class="itinerary-step__content"><h4>Encuentro en el Parque Principal</h4><p class="text-secondary">Presentación del grupo y contexto histórico de Barichara.</p></div></div>
+            <div class="itinerary-step"><span class="badge-time">17:30</span><div class="itinerary-step__content"><h4>Calles y solares de San Antonio</h4><p class="text-secondary">Un paseo por sus plazuelas, talleres de talla en piedra y pequeñas historias locales.</p></div></div>
+            <div class="itinerary-step"><span class="badge-time">18:15</span><div class="itinerary-step__content"><h4>Mirador del Salto del Mico</h4><p class="text-secondary">Vistas de la cordillera y una pausa para disfrutar del atardecer.</p></div></div>
+            <div class="itinerary-step"><span class="badge-time">19:15</span><div class="itinerary-step__content"><h4>Regreso por el Paseo de Santa Bárbara</h4><p class="text-secondary">Últimas paradas junto a la capilla colonial. Fin del recorrido a las 20:00.</p></div></div>
+          </div>
+        </section>
+
+        <section class="host-summary-card">
+          <div class="host-summary-card__top">
+            <div class="host-summary-card__profile">
+              <span class="avatar-placeholder avatar-placeholder--lg">
+                <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </span>
+              <div>
+                <h3 class="heading-4">Tu guía: Lucía Martín</h3>
+                <p class="text-secondary">Historiadora local · 6 años de experiencia</p>
+              </div>
+            </div>
+            <span class="badge badge-verified">Verificada</span>
+          </div>
+          <p class="text-secondary" style="margin-bottom: 1.15rem;">
+            Nací en Barichara y me encanta compartir las historias que no aparecen en las guías. Te acompaño a descubrir mi pueblo sin prisas.
+          </p>
+          <a href="guia.html" class="btn btn-outline btn-sm">Ver perfil de Lucía</a>
+        </section>
+      </div>
+
+      <aside class="booking-widget">
+        <div class="booking-widget__price">$95.000 COP <span>/ persona</span></div>
+        <p class="booking-widget__sub">Tarifa de adulto · Grupo compartido</p>
+        <form action="reserva.html" method="get">
+          <div class="price-breakdown">
+            <div class="price-row"><span>$95.000 COP × 2 personas</span><span>$190.000 COP</span></div>
+            <div class="price-row"><span>Gastos de servicio</span><span>$19.000 COP</span></div>
+            <div class="price-row price-row--total"><span>Total (COP)</span><span class="total-amount">$209.000 COP</span></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1.15rem;">Reservar</button>
+        </form>
+      </aside>
+    </div>
+    ====================================================================== -->
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-brand__logo">explora</a>
+          <p class="text-secondary">
+            Descubre cada destino con quienes mejor lo conocen.<br />
+            Experiencias locales, a tu ritmo.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Descubre</h4>
+          <ul class="footer-col__list">
+            <li><a href="explorar.html">Destinos</a></li>
+            <li><a href="explorar.html">Experiencias</a></li>
+            <li><a href="guia.html">Guías locales</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Para guías</h4>
+          <ul class="footer-col__list">
+            <li><a href="index.html#modal-hazte-guia">Publica tu experiencia</a></li>
+            <li><a href="index.html#modal-hazte-guia">Centro de ayuda</a></li>
+            <li><a href="index.html#modal-login">Acceso al dashboard</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Explora</h4>
+          <ul class="footer-col__list">
+            <li><a href="guia.html">Sobre nosotros</a></li>
+            <li><a href="guia.html">Contacto</a></li>
+            <li><a href="experiencia.html">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Explora Colombia. Todos los derechos reservados.</span>
+        <div class="footer-bottom__links">
+          <a href="#">Privacidad</a>
+          <span>·</span>
+          <a href="#">Términos</a>
+          <span>·</span>
+          <strong>Español (Colombia) / COP ($)</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

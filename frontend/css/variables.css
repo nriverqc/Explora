@@ -1,0 +1,136 @@
+/* ==========================================================================
+   EXPLORA — VARIABLES Y TOKENS DE DISEÑO (MINI UI KIT)
+   Plataforma web turística colombiana
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap');
+
+:root {
+  /* Paleta de Colores Oficial — Mini UI Kit */
+  --color-primary: #176B55;
+  --color-primary-hover: #125543;
+  --color-primary-active: #0E4234;
+  --color-primary-light: #E8F3EF;
+  --color-primary-subtle: #F1F7F4;
+
+  --color-secondary: #E8A44A;
+  --color-secondary-hover: #D69135;
+  --color-secondary-active: #BF7E26;
+  --color-secondary-light: #FDF4E7;
+
+  --color-bg: #F5F3ED;
+  --color-bg-alt: #FAF9F5;
+  --color-footer-bg: #EBF3EE;
+  --color-surface: #FFFFFF;
+
+  --color-text-main: #26332E;
+  --color-text-secondary: #758078;
+  --color-text-muted: #949E97;
+  --color-text-inverse: #FFFFFF;
+
+  --color-border: #E4E8E2;
+  --color-border-hover: #CBD2C9;
+  --color-border-focus: #176B55;
+
+  /* Estados Semánticos */
+  --color-success-bg: #DDF2E6;
+  --color-success-text: #145E3A;
+  --color-success-border: #B8E2CA;
+
+  --color-warning-bg: #FFF0D9;
+  --color-warning-text: #945B0A;
+  --color-warning-border: #F5D7A8;
+
+  --color-error-bg: #FCE4E2;
+  --color-error-text: #A8251C;
+  --color-error-border: #F5B8B3;
+  --color-danger: #C9352B;
+  --color-danger-hover: #A8251C;
+
+  /* Tipografías */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-secondary: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Jerarquía Tipográfica Desktop */
+  --text-display: 3rem;       /* 48px */
+  --text-h1: 2.5rem;          /* 40px */
+  --text-h2: 2rem;            /* 32px */
+  --text-h3: 1.5rem;          /* 24px */
+  --text-h4: 1.25rem;         /* 20px */
+  --text-body: 1rem;          /* 16px */
+  --text-secondary: 0.875rem; /* 14px */
+  --text-caption: 0.75rem;    /* 12px */
+
+  /* Alturas de línea */
+  --leading-tight: 1.18;
+  --leading-snug: 1.3;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.65;
+
+  /* Pesos tipográficos */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Espaciados (Sistema base 4px / 8px) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-20: 5rem;    /* 80px */
+
+  /* Radios y Dimensiones */
+  --radius-sm: 6px;
+  --radius-md: 8px;    /* Botones e inputs */
+  --radius-lg: 12px;
+  --radius-xl: 16px;   /* Cards y contenedores */
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+
+  --input-height: 46px; /* Rango requerido 44-48px */
+  --input-height-sm: 40px;
+
+  /* Contenedor Principal */
+  --container-max: 1240px;
+  --container-padding: 1.5rem;
+
+  /* Sombras sutiles fieles al mockup */
+  --shadow-xs: 0 1px 2px rgba(38, 51, 46, 0.04);
+  --shadow-sm: 0 2px 8px rgba(38, 51, 46, 0.05);
+  --shadow-md: 0 6px 20px rgba(38, 51, 46, 0.07);
+  --shadow-lg: 0 12px 32px rgba(38, 51, 46, 0.1);
+  --shadow-focus: 0 0 0 3px rgba(23, 107, 85, 0.22);
+
+  /* Transiciones */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 240ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Adaptación de Jerarquía Tipográfica para Tablet y Móvil */
+@media (max-width: 1024px) {
+  :root {
+    --text-display: 2.375rem; /* 38px */
+    --text-h1: 2.125rem;      /* 34px */
+    --text-h2: 1.75rem;       /* 28px */
+    --text-h3: 1.35rem;       /* 21.6px */
+    --text-h4: 1.125rem;      /* 18px */
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --text-display: 1.875rem; /* 30px */
+    --text-h1: 1.75rem;       /* 28px */
+    --text-h2: 1.5rem;        /* 24px */
+    --text-h3: 1.25rem;       /* 20px */
+    --text-h4: 1.0625rem;     /* 17px */
+    --container-padding: 1rem;
+  }
+}
