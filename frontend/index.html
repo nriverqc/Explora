@@ -29,13 +29,14 @@
       </a>
 
       <!-- Toggle móvil sin JS -->
-      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Abrir menú de navegación" />
-      <label for="nav-toggle" class="nav-toggle-label" aria-label="Menú">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+      <label for="nav-toggle" class="nav-toggle-label">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
           <line x1="3" y1="6" x2="21" y2="6"></line>
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="18" x2="21" y2="18"></line>
         </svg>
+        <span class="sr-only">Abrir menú de navegación</span>
       </label>
 
       <nav class="nav-links" aria-label="Navegación principal">
@@ -343,11 +344,11 @@
                 <div class="experience-card__price">
                   <strong>$95.000 COP</strong> / persona
                 </div>
-                <div class="experience-card__rating" aria-label="Valoración 4,9 de 5 con 128 reseñas">
+                <div class="experience-card__rating">
                   <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
                     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                   </svg>
-                  4,9 <span>(128)</span>
+                  <span class="sr-only">Valoración </span>4,9 <span>(128<span class="sr-only"> reseñas</span>)</span>
                 </div>
               </div>
             </div>
@@ -388,11 +389,11 @@
                 <div class="experience-card__price">
                   <strong>$135.000 COP</strong> / persona
                 </div>
-                <div class="experience-card__rating" aria-label="Valoración 4,8 de 5 con 96 reseñas">
+                <div class="experience-card__rating">
                   <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
                     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                   </svg>
-                  4,8 <span>(96)</span>
+                  <span class="sr-only">Valoración </span>4,8 <span>(96<span class="sr-only"> reseñas</span>)</span>
                 </div>
               </div>
             </div>
@@ -433,11 +434,11 @@
                 <div class="experience-card__price">
                   <strong>$115.000 COP</strong> / persona
                 </div>
-                <div class="experience-card__rating" aria-label="Valoración 4,9 de 5 con 64 reseñas">
+                <div class="experience-card__rating">
                   <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
                     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                   </svg>
-                  4,9 <span>(64)</span>
+                  <span class="sr-only">Valoración </span>4,9 <span>(64<span class="sr-only"> reseñas</span>)</span>
                 </div>
               </div>
             </div>
@@ -586,7 +587,7 @@
         </div>
         <div class="form-group">
           <label for="guia-rnt" class="form-label">Número de Tarjeta Profesional / RNT <span class="required-mark">*</span></label>
-          <input type="text" id="guia-rnt" class="form-control" placeholder="Ej. RNT-84920" required pattern="[A-Za-z0-9\-]{5,15}" />
+          <input type="text" id="guia-rnt" class="form-control" placeholder="Ej. RNT-84920" required pattern="[A-Za-z0-9-]{5,15}" />
           <span class="field-error-msg">Ingresa un código RNT válido entre 5 y 15 caracteres.</span>
         </div>
         <div style="display: flex; justify-content: flex-end; gap: 0.75rem; margin-top: 0.5rem;">

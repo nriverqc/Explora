@@ -74,6 +74,19 @@ textarea {
   box-shadow: var(--shadow-focus);
 }
 
+/* Texto solo para lectores de pantalla (Accesibilidad A11y / W3C) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 /* Utilidades de Tipografía */
 .heading-display {
   font-family: var(--font-secondary);
