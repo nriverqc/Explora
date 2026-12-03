@@ -52,7 +52,7 @@ Dado que el proyecto está construido al 100 % con **HTML5 y CSS3 estándar** y 
 1. **Inicio (`frontend/index.html`)**
    - Navegación principal (`Inicio`, `Explorar`, `Guías locales`, `Hazte guía`, `Iniciar sesión`, `Registrarse`).
    - Hero principal con buscador horizontal de 4 campos (`Destino`, `Fecha`, `Personas`, `Categoría`) y botón `Buscar`.
-   - Sección **Destinos populares** (Barichara, Cartagena, Santa Marta, Mompox).
+   - Sección **Destinos populares** (Bogotá, Cartagena, Santa Marta, Mompox).
    - Sección **Experiencias recomendadas** con etiquetas de categoría, duración, guía, calificación y precios en **COP**.
    - Sección **Personas que te acercan al lugar** con tarjetas de guías locales verificados.
 
@@ -69,7 +69,7 @@ Dado que el proyecto está construido al 100 % con **HTML5 y CSS3 estándar** y 
 
 4. **Perfil de Guía Local (`frontend/guia.html`)**
    - Cabecera de presentación de **Lucía Martín** con insignia de `Guía verificada`, etiquetas de idiomas y botones de acción (`Ver experiencias`, `Contactar con Lucía`).
-   - Bloque de biografía con métricas destacadas (`6 años`, `3 rutas`, `283 valoraciones`) y tarjeta lateral `Conoce a tu guía` (Identidad verificada, Graduada en Historia UIS, Registro Nacional de Turismo MinCIT, Experta en Barichara).
+   - Bloque de biografía con métricas destacadas (`6 años`, `3 rutas`, `283 valoraciones`) y tarjeta lateral `Conoce a tu guía` (Identidad verificada, Graduada en Historia UIS, Registro Nacional de Turismo MinCIT, Experta en Bogotá).
    - Listado de sus 3 experiencias publicadas y sección de distribución de valoraciones (`4,9 / 5`) con barras de progreso y reseñas recientes.
 
 5. **Completa tu Reserva (`frontend/reserva.html`)**
