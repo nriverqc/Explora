@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Completa tu reserva en Explora Colombia. Tarifas transparentes en pesos colombianos (COP)." />
-  <title>Completa tu reserva — Próximamente | Explora Colombia</title>
+  <meta name="description" content="Completa tu reserva para San Antonio y miradores al atardecer en Barichara. Tarifas transparentes en pesos colombianos (COP) y cancelación gratuita." />
+  <title>Completa tu reserva — Explora Colombia</title>
   <link rel="icon" type="image/svg+xml" href="assets/icons/logo-explora.svg" />
   <link rel="stylesheet" href="css/variables.css" />
   <link rel="stylesheet" href="css/components.css" />
@@ -52,169 +52,423 @@
   </header>
 
   <!-- ========================================================================
-       VISTA ACTIVA: PRÓXIMAMENTE
+       CONTENIDO PRINCIPAL — COMPLETA TU RESERVA
        ======================================================================== -->
   <main id="contenido-principal" class="container">
+    <!-- Breadcrumbs -->
     <nav class="breadcrumbs" aria-label="Ruta de navegación">
       <ol class="breadcrumbs__list">
         <li class="breadcrumbs__item"><a href="index.html">Inicio</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item"><a href="explorar.html?destino=Barichara">Barichara</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item"><a href="experiencia.html">San Antonio y miradores</a></li>
         <li class="breadcrumbs__item" aria-hidden="true">/</li>
         <li class="breadcrumbs__item breadcrumbs__current" aria-current="page">Reserva</li>
       </ol>
     </nav>
 
-    <section class="coming-soon-section" aria-labelledby="proximamente-reserva">
-      <div class="coming-soon-card">
-        <span class="coming-soon-card__icon" aria-hidden="true">
-          <svg class="icon icon-lg" viewBox="0 0 24 24">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-            <line x1="16" y1="2" x2="16" y2="6"></line>
-            <line x1="8" y1="2" x2="8" y2="6"></line>
-            <line x1="3" y1="10" x2="21" y2="10"></line>
-          </svg>
-        </span>
-        <span class="eyebrow">GESTIÓN DE RESERVAS</span>
-        <h1 id="proximamente-reserva" class="heading-2">Próximamente</h1>
-        <p class="text-secondary">
-          El módulo de reserva paso a paso, selección de calendario y confirmación de cupos estará habilitado próximamente. 
-        </p>
-        <div class="coming-soon-card__actions">
-          <a href="index.html" class="btn btn-primary">Volver al inicio</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         CÓDIGO COMPLETO DE LA PANTALLA "COMPLETA TU RESERVA" (COMENTADO)
-         Descomentar este bloque cuando se desee activar la vista completa.
-         ======================================================================
+    <!-- Cabecera -->
     <div class="page-header">
       <h1 class="heading-1">Completa tu reserva</h1>
       <p class="page-header__subtitle">Elige los detalles y revisa el resumen antes de confirmar.</p>
     </div>
 
-    <div class="stepper-bar" role="list" aria-label="Progreso de la reserva">
-      <div class="stepper-item stepper-item--done" role="listitem">
+    <!-- Stepper de 3 pasos (Heurística 1: Visibilidad del estado del sistema) -->
+    <ol class="stepper-bar" aria-label="Progreso de la reserva">
+      <li class="stepper-item stepper-item--done">
         <span class="stepper-item__badge" aria-hidden="true">✓</span>
         <span>Experiencia seleccionada</span>
-      </div>
-      <div class="stepper-item stepper-item--active" role="listitem" aria-current="step">
+      </li>
+      <li class="stepper-item stepper-item--active" aria-current="step">
         <span class="stepper-item__badge">2</span>
         <span>Datos de la reserva</span>
-      </div>
-      <div class="stepper-item" role="listitem">
+      </li>
+      <li class="stepper-item">
         <span class="stepper-item__badge">3</span>
         <span>Confirmación</span>
-      </div>
-    </div>
+      </li>
+    </ol>
 
-    <form id="form-reserva" action="#" method="get" class="checkout-layout">
+    <!-- Formulario envolvente para conectar los 3 bloques con el botón de confirmación -->
+    <form id="form-reserva" action="#modal-reserva-confirmada" method="get" class="checkout-layout">
+      <!-- COLUMNA IZQUIERDA: PASOS 1, 2 Y 3 -->
       <div>
-        <section class="checkout-step-card">
+        <!-- PASO 1: Elige fecha y horario -->
+        <section class="checkout-step-card" aria-labelledby="step1-heading">
           <div class="checkout-step-header">
             <span class="step-number-pill">1</span>
-            <h2 class="heading-3">Elige fecha y horario</h2>
+            <h2 id="step1-heading" class="heading-3">Elige fecha y horario</h2>
           </div>
 
           <div class="datetime-picker-grid">
+            <!-- Calendario Noviembre 2026 -->
             <div class="calendar-widget">
               <div class="calendar-header">
-                <button type="button" class="calendar-nav-btn">‹</button>
+                <button type="button" class="calendar-nav-btn" aria-label="Mes anterior">‹</button>
                 <span>Noviembre 2026</span>
-                <button type="button" class="calendar-nav-btn">›</button>
+                <button type="button" class="calendar-nav-btn" aria-label="Mes siguiente">›</button>
               </div>
               <div class="calendar-grid">
-                <span class="calendar-weekday">L</span><span class="calendar-weekday">M</span><span class="calendar-weekday">X</span><span class="calendar-weekday">J</span><span class="calendar-weekday">V</span><span class="calendar-weekday">S</span><span class="calendar-weekday">D</span>
-                <span></span><span></span><span></span><span></span><span></span><span></span><span class="calendar-day">1</span>
-                <span class="calendar-day">2</span><span class="calendar-day">3</span><span class="calendar-day">4</span><span class="calendar-day">5</span><span class="calendar-day">6</span><span class="calendar-day">7</span><span class="calendar-day">8</span>
-                <span class="calendar-day">9</span><span class="calendar-day">10</span><span class="calendar-day">11</span><span class="calendar-day">12</span><span class="calendar-day">13</span><span class="calendar-day">14</span><span class="calendar-day">15</span>
-                <span class="calendar-day">16</span><span class="calendar-day">17</span><span class="calendar-day is-selected">18</span><span class="calendar-day">19</span><span class="calendar-day">20</span><span class="calendar-day">21</span><span class="calendar-day">22</span>
-                <span class="calendar-day">23</span><span class="calendar-day">24</span><span class="calendar-day">25</span><span class="calendar-day">26</span><span class="calendar-day">27</span><span class="calendar-day">28</span><span class="calendar-day">29</span>
+                <span class="calendar-weekday">L</span>
+                <span class="calendar-weekday">M</span>
+                <span class="calendar-weekday">X</span>
+                <span class="calendar-weekday">J</span>
+                <span class="calendar-weekday">V</span>
+                <span class="calendar-weekday">S</span>
+                <span class="calendar-weekday">D</span>
+
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span class="calendar-day">1</span>
+
+                <span class="calendar-day">2</span>
+                <span class="calendar-day">3</span>
+                <span class="calendar-day">4</span>
+                <span class="calendar-day">5</span>
+                <span class="calendar-day">6</span>
+                <span class="calendar-day">7</span>
+                <span class="calendar-day">8</span>
+
+                <span class="calendar-day">9</span>
+                <span class="calendar-day">10</span>
+                <span class="calendar-day">11</span>
+                <span class="calendar-day">12</span>
+                <span class="calendar-day">13</span>
+                <span class="calendar-day">14</span>
+                <span class="calendar-day">15</span>
+
+                <span class="calendar-day">16</span>
+                <span class="calendar-day">17</span>
+                <span class="calendar-day is-selected" aria-current="date">18</span>
+                <span class="calendar-day">19</span>
+                <span class="calendar-day">20</span>
+                <span class="calendar-day">21</span>
+                <span class="calendar-day">22</span>
+
+                <span class="calendar-day">23</span>
+                <span class="calendar-day">24</span>
+                <span class="calendar-day">25</span>
+                <span class="calendar-day">26</span>
+                <span class="calendar-day">27</span>
+                <span class="calendar-day">28</span>
+                <span class="calendar-day">29</span>
+
                 <span class="calendar-day">30</span>
               </div>
             </div>
 
+            <!-- Selección de Horarios -->
             <div>
-              <h3 style="font-size: var(--text-secondary); font-weight: 700; margin-bottom: 0.25rem;">Miércoles, 18 de noviembre</h3>
+              <h3 style="font-size: var(--text-secondary); font-weight: 700; margin-bottom: 0.25rem;">
+                Miércoles, 18 de noviembre
+              </h3>
               <p class="text-caption">Hora local de Colombia (COT). El recorrido dura 3 horas.</p>
-              <div class="timeslots-list">
-                <label class="timeslot-option"><input type="radio" name="horario" value="16:00-19:00" /><span class="timeslot-box"><span>16:00 – 19:00</span></span></label>
-                <label class="timeslot-option"><input type="radio" name="horario" value="17:00-20:00" checked /><span class="timeslot-box"><span>17:00 – 20:00</span><span>✓</span></span></label>
-                <label class="timeslot-option"><input type="radio" name="horario" value="18:00-21:00" /><span class="timeslot-box"><span>18:00 – 21:00</span></span></label>
+
+              <div class="timeslots-list" role="radiogroup" aria-label="Horarios disponibles">
+                <label class="timeslot-option">
+                  <input type="radio" name="horario" value="16:00-19:00" />
+                  <span class="timeslot-box">
+                    <span>16:00 – 19:00</span>
+                  </span>
+                </label>
+
+                <label class="timeslot-option">
+                  <input type="radio" name="horario" value="17:00-20:00" checked />
+                  <span class="timeslot-box">
+                    <span>17:00 – 20:00</span>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                  </span>
+                </label>
+
+                <label class="timeslot-option">
+                  <input type="radio" name="horario" value="18:00-21:00" />
+                  <span class="timeslot-box">
+                    <span>18:00 – 21:00</span>
+                  </span>
+                </label>
               </div>
-              <span class="badge badge-verified">6 plazas disponibles a las 17:00</span>
+
+              <span class="badge badge-verified">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                </svg>
+                6 plazas disponibles a las 17:00
+              </span>
             </div>
           </div>
         </section>
 
-        <section class="checkout-step-card">
+        <!-- PASO 2: ¿Cuántas personas vienen? -->
+        <section class="checkout-step-card" aria-labelledby="step2-heading">
           <div class="checkout-step-header">
             <span class="step-number-pill">2</span>
-            <h2 class="heading-3">¿Cuántas personas vienen?</h2>
+            <h2 id="step2-heading" class="heading-3">¿Cuántas personas vienen?</h2>
           </div>
+
           <div class="pax-selector-row">
             <div>
               <h3 style="font-size: var(--text-secondary); font-weight: 700;">Adultos · $95.000 COP por persona</h3>
               <p class="text-caption">Mayores de 12 años · Máximo 8 por grupo</p>
             </div>
+
             <div class="qty-control">
-              <span class="qty-btn">−</span>
-              <span class="qty-value">2</span>
-              <span class="qty-btn">+</span>
+              <button type="button" class="qty-btn" aria-label="Disminuir cantidad">−</button>
+              <span class="qty-value" aria-live="polite">2</span>
+              <button type="button" class="qty-btn" aria-label="Aumentar cantidad">+</button>
             </div>
           </div>
         </section>
 
-        <section class="checkout-step-card">
+        <!-- PASO 3: Tus datos de contacto -->
+        <section class="checkout-step-card" aria-labelledby="step3-heading">
           <div class="checkout-step-header" style="margin-bottom: 0.35rem;">
             <span class="step-number-pill">3</span>
-            <h2 class="heading-3">Tus datos de contacto</h2>
+            <h2 id="step3-heading" class="heading-3">Tus datos de contacto</h2>
           </div>
           <p class="text-secondary">Enviaremos los detalles y el punto de encuentro a este correo.</p>
+
           <div class="contact-form-grid">
             <div class="form-group">
               <label for="contacto-nombre" class="form-label">Nombre <span class="required-mark">*</span></label>
-              <input type="text" id="contacto-nombre" name="nombre" class="form-control" value="Ana" required />
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="contacto-nombre"
+                  name="nombre"
+                  class="form-control"
+                  value="Ana"
+                  placeholder="Tu nombre"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                />
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <span class="field-error-msg">Ingresa tu nombre (mínimo 2 caracteres).</span>
+              </div>
             </div>
+
             <div class="form-group">
               <label for="contacto-apellidos" class="form-label">Apellidos <span class="required-mark">*</span></label>
-              <input type="text" id="contacto-apellidos" name="apellidos" class="form-control" value="Torres" required />
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="contacto-apellidos"
+                  name="apellidos"
+                  class="form-control"
+                  value="Torres"
+                  placeholder="Tus apellidos"
+                  required
+                  minlength="2"
+                  maxlength="60"
+                />
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <span class="field-error-msg">Ingresa tus apellidos.</span>
+              </div>
             </div>
+
             <div class="form-group full-span">
               <label for="contacto-email" class="form-label">Correo electrónico <span class="required-mark">*</span></label>
-              <input type="email" id="contacto-email" name="email" class="form-control" value="ana.torres@ejemplo.com" required />
+              <div class="input-wrapper">
+                <input
+                  type="email"
+                  id="contacto-email"
+                  name="email"
+                  class="form-control"
+                  value="ana.torres@ejemplo.com"
+                  placeholder="correo@ejemplo.com"
+                  required
+                />
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <span class="field-error-msg">Ingresa un correo electrónico válido.</span>
+              </div>
             </div>
+
             <div class="form-group full-span">
               <label for="contacto-telefono" class="form-label">Teléfono (opcional)</label>
-              <input type="tel" id="contacto-telefono" name="telefono" class="form-control" value="+57 300 123 4567" />
+              <div class="input-wrapper">
+                <input
+                  type="tel"
+                  id="contacto-telefono"
+                  name="telefono"
+                  class="form-control"
+                  value="+57 300 123 4567"
+                  placeholder="+57 300 000 0000"
+                  pattern="[+0-9\s-]{7,20}"
+                />
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+              </div>
             </div>
           </div>
         </section>
+
+        <p class="text-caption" style="display: flex; align-items: center; gap: 0.45rem; padding-left: 0.25rem;">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>¿Tienes alguna duda? <a href="guia.html#modal-contactar" style="color: var(--color-primary); font-weight: 600;">Contacta con Lucía antes de reservar.</a></span>
+        </p>
       </div>
 
-      <aside class="checkout-summary-card">
-        <h2 class="heading-3">Tu experiencia</h2>
-        <div class="media-placeholder" style="height: 148px; border-radius: var(--radius-lg); margin: 0.85rem 0 1rem;">
+      <!-- COLUMNA DERECHA: RESUMEN DE TU EXPERIENCIA -->
+      <aside class="checkout-summary-card" aria-labelledby="resumen-exp-heading">
+        <h2 id="resumen-exp-heading" class="heading-3">Tu experiencia</h2>
+        <div class="media-placeholder" style="height: 148px; min-height: 148px; border-radius: var(--radius-lg); margin: 0.85rem 0 1rem; border: 1px solid var(--color-border);" role="img" aria-label="Icono de imagen de San Antonio y miradores al atardecer">
           <span class="media-placeholder__icon-wrap">
-            <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
           </span>
         </div>
+
         <h3 class="heading-4" style="margin-bottom: 0.25rem;">San Antonio y miradores al atardecer</h3>
         <p class="text-caption" style="margin-bottom: 0.5rem;">Barichara, Colombia · Recorrido a pie · 3 horas</p>
-        <div style="display: flex; align-items: center; gap: 0.55rem; margin-top: 0.5rem;">
-          <span class="avatar-placeholder"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>
-          <span class="text-caption" style="font-weight: 600;">Con Lucía Martín · Verificada</span>
+
+        <p style="font-size: var(--text-caption); font-weight: 700; display: flex; align-items: center; gap: 0.3rem; margin-bottom: 0.75rem;">
+          <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+          4,9 · 128 reseñas
+        </p>
+
+        <div style="display: flex; align-items: center; gap: 0.55rem;">
+          <span class="avatar-placeholder" role="img" aria-label="Icono de perfil de guía Lucía Martín">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </span>
+          <span class="text-caption" style="font-weight: 600; color: var(--color-text-main);">Con Lucía Martín · Verificada</span>
         </div>
-        <div class="price-breakdown">
-          <div class="price-row"><span>$95.000 COP × 2 personas</span><span>$190.000 COP</span></div>
-          <div class="price-row"><span>Gastos de servicio</span><span>$19.000 COP</span></div>
-          <div class="price-row price-row--total"><span>Total (COP)</span><span class="total-amount">$209.000 COP</span></div>
+
+        <div class="checkout-meta-list">
+          <div class="checkout-meta-item">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="color: var(--color-text-secondary);">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Miércoles, 18 de noviembre de 2026</span>
+          </div>
+
+          <div class="checkout-meta-item">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="color: var(--color-text-secondary);">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span>17:00 – 20:00 · Hora local</span>
+          </div>
+
+          <div class="checkout-meta-item">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true" style="color: var(--color-text-secondary);">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+            </svg>
+            <span>2 adultos</span>
+          </div>
         </div>
-        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1rem;">Confirmar reserva · $209.000 COP</button>
+
+        <h4 style="font-size: var(--text-secondary); font-weight: 700; margin-bottom: 0.75rem;">Resumen del precio</h4>
+        <div class="price-breakdown" style="border-top: none; padding-top: 0; margin-top: 0;">
+          <div class="price-row">
+            <span>$95.000 COP × 2 personas</span>
+            <span>$190.000 COP</span>
+          </div>
+          <div class="price-row">
+            <span>Gastos de servicio</span>
+            <span>$19.000 COP</span>
+          </div>
+          <div class="price-row price-row--total">
+            <span>Total (COP)</span>
+            <span class="total-amount">$209.000 COP</span>
+          </div>
+        </div>
+        <p class="text-caption" style="margin-top: 0.35rem; margin-bottom: 1rem;">Impuestos incluidos. Sin cargos adicionales.</p>
+
+        <div class="alert alert-success" style="margin-bottom: 1rem;">
+          <div>
+            <strong style="display: block; margin-bottom: 0.15rem;">Cancelación gratuita hasta el 17 nov, 17:00</strong>
+            <span style="font-size: var(--text-caption);">Hasta 24 horas antes del inicio. Después, la reserva no es reembolsable.</span>
+          </div>
+        </div>
+
+        <label class="check-item" style="margin-bottom: 1rem;">
+          <input type="checkbox" name="terminos" checked required />
+          <span class="text-caption" style="color: var(--color-text-main);">Acepto los términos y la cancelación</span>
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          Confirmar reserva · $209.000 COP
+        </button>
+
+        <p class="text-caption" style="text-align: center; margin-top: 0.75rem;">
+          Recibirás la confirmación y todos los detalles de la experiencia por correo electrónico.
+        </p>
       </aside>
     </form>
-    ====================================================================== -->
   </main>
+
+  <!-- Modal: Paso 3 Confirmación Visual de la Reserva (Simulación Frontend) -->
+  <div id="modal-reserva-confirmada" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="confirm-reserva-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">PASO 3 DE 3 · CONFIRMACIÓN</span>
+          <h3 id="confirm-reserva-title" class="heading-3">¡Solicitud de reserva validada!</h3>
+        </div>
+        <a href="#" class="modal-close" aria-label="Cerrar">✕</a>
+      </div>
+
+      <div class="alert alert-success" style="margin-bottom: 1.15rem;">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <div>
+          <strong>Confirmación visual (Simulación Frontend):</strong><br />
+          Esta vista simula el paso 3 de confirmación sin realizar un cargo bancario ni guardar en base de datos real.
+        </div>
+      </div>
+
+      <div style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1rem; margin-bottom: 1.25rem; font-size: var(--text-secondary);">
+        <p style="margin-bottom: 0.35rem;"><strong>Experiencia:</strong> San Antonio y miradores al atardecer (Barichara, Colombia)</p>
+        <p style="margin-bottom: 0.35rem;"><strong>Guía local:</strong> Lucía Martín (Verificada)</p>
+        <p style="margin-bottom: 0.35rem;"><strong>Fecha y hora:</strong> Miércoles, 18 de noviembre de 2026 · 17:00 – 20:00</p>
+        <p style="margin-bottom: 0.35rem;"><strong>Viajeros:</strong> 2 adultos (Ana Torres)</p>
+        <p><strong>Total en pesos colombianos:</strong> <span style="color: var(--color-primary); font-weight: 700;">$209.000 COP</span></p>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap;">
+        <a href="#" class="btn btn-outline">Modificar datos</a>
+        <a href="index.html" class="btn btn-primary">Volver al inicio</a>
+      </div>
+    </div>
+  </div>
 
   <!-- ========================================================================
        FOOTER
@@ -252,7 +506,7 @@
           <h4 class="footer-col__title">Explora</h4>
           <ul class="footer-col__list">
             <li><a href="guia.html">Sobre nosotros</a></li>
-            <li><a href="guia.html">Contacto</a></li>
+            <li><a href="guia.html#modal-contactar">Contacto</a></li>
             <li><a href="experiencia.html">Preguntas frecuentes</a></li>
           </ul>
         </div>

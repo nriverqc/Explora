@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Detalle de experiencia turística en Barichara, Colombia. Reserva en pesos colombianos (COP)." />
-  <title>Detalle de experiencia — Próximamente | Explora Colombia</title>
+  <meta name="description" content="San Antonio y miradores al atardecer en Barichara con Lucía Martín. Recorrido cultural a pie de 3 horas. Reserva por $95.000 COP por persona." />
+  <title>San Antonio y miradores al atardecer — Explora Colombia</title>
   <link rel="icon" type="image/svg+xml" href="assets/icons/logo-explora.svg" />
   <link rel="stylesheet" href="css/variables.css" />
   <link rel="stylesheet" href="css/components.css" />
@@ -52,48 +52,32 @@
   </header>
 
   <!-- ========================================================================
-       VISTA ACTIVA: PRÓXIMAMENTE
+       CONTENIDO PRINCIPAL — DETALLE DE EXPERIENCIA
        ======================================================================== -->
   <main id="contenido-principal" class="container">
+    <!-- Breadcrumbs -->
     <nav class="breadcrumbs" aria-label="Ruta de navegación">
       <ol class="breadcrumbs__list">
         <li class="breadcrumbs__item"><a href="index.html">Inicio</a></li>
         <li class="breadcrumbs__item" aria-hidden="true">/</li>
         <li class="breadcrumbs__item"><a href="explorar.html">Explorar</a></li>
         <li class="breadcrumbs__item" aria-hidden="true">/</li>
-        <li class="breadcrumbs__item breadcrumbs__current" aria-current="page">Detalle de experiencia</li>
+        <li class="breadcrumbs__item"><a href="explorar.html?destino=Barichara">Barichara</a></li>
+        <li class="breadcrumbs__item" aria-hidden="true">/</li>
+        <li class="breadcrumbs__item breadcrumbs__current" aria-current="page">San Antonio y miradores al atardecer</li>
       </ol>
     </nav>
 
-    <section class="coming-soon-section" aria-labelledby="proximamente-experiencia">
-      <div class="coming-soon-card">
-        <span class="coming-soon-card__icon" aria-hidden="true">
-          <svg class="icon icon-lg" viewBox="0 0 24 24">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
-        </span>
-        <span class="eyebrow">DETALLE DE RUTA</span>
-        <h1 id="proximamente-experiencia" class="heading-2">Próximamente</h1>
-        <p class="text-secondary">
-          La ficha detallada de esta experiencia cultural, su itinerario paso a paso y el selector de cupos estarán habilitados próximamente.
-        </p>
-        <div class="coming-soon-card__actions">
-          <a href="index.html" class="btn btn-primary">Volver al inicio</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         CÓDIGO COMPLETO DE LA PANTALLA "DETALLE DE EXPERIENCIA" (COMENTADO)
-         Descomentar este bloque cuando se desee activar la vista completa.
-         ======================================================================
+    <!-- Cabecera de Experiencia -->
     <div class="exp-header">
       <div>
         <h1 class="heading-1">San Antonio y miradores al atardecer</h1>
         <div class="exp-header__meta">
           <span style="display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; color: var(--color-text-main);">
-            ★ 4,9 · 128 reseñas
+            <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            4,9 · 128 reseñas
           </span>
           <span>Barichara, Colombia · Barrio San Antonio</span>
           <span class="badge badge-category">Cultura</span>
@@ -101,95 +85,494 @@
       </div>
 
       <div class="exp-header__actions">
-        <a href="#modal-compartir" class="btn btn-outline btn-sm">Compartir</a>
-        <a href="#modal-guardado" class="btn btn-outline btn-sm">Guardar</a>
+        <a href="#modal-compartir" class="btn btn-outline btn-sm">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Compartir</span>
+        </a>
+        <a href="#modal-guardado" class="btn btn-outline btn-sm">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span>Guardar</span>
+        </a>
       </div>
     </div>
 
-    <section class="bento-gallery" aria-label="Galería de iconos de la experiencia">
+    <!-- Galería Bento de 5 contenedores con iconos -->
+    <section class="bento-gallery" aria-label="Galería visual de la experiencia">
       <div class="bento-item bento-item--main">
-        <div class="media-placeholder" role="img" aria-label="Icono de imagen principal">
+        <div class="media-placeholder" role="img" aria-label="Icono de imagen panorámica principal de Barichara">
           <span class="media-placeholder__icon-wrap">
-            <svg class="icon icon-lg" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </span>
+          <span class="media-placeholder__label">Vista panorámica al atardecer</span>
+        </div>
+      </div>
+      <div class="bento-item">
+        <div class="media-placeholder" role="img" aria-label="Icono de imagen del mirador">
+          <span class="media-placeholder__icon-wrap">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
           </span>
         </div>
       </div>
       <div class="bento-item">
-        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
+        <div class="media-placeholder" role="img" aria-label="Icono de imagen de guía con viajeros">
+          <span class="media-placeholder__icon-wrap">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </span>
+        </div>
       </div>
       <div class="bento-item">
-        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
+        <div class="media-placeholder" role="img" aria-label="Icono de imagen de calle empedrada">
+          <span class="media-placeholder__icon-wrap">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </span>
+        </div>
       </div>
       <div class="bento-item">
-        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
-      </div>
-      <div class="bento-item">
-        <div class="media-placeholder"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span></div>
-        <a href="#modal-galeria" class="bento-gallery__btn">Ver las 8 imágenes</a>
+        <div class="media-placeholder" role="img" aria-label="Icono de imagen de talleres artesanales">
+          <span class="media-placeholder__icon-wrap">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </span>
+        </div>
+        <a href="#modal-galeria" class="bento-gallery__btn">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+          <span>Ver las 8 imágenes</span>
+        </a>
       </div>
     </section>
 
+    <!-- Layout de Detalle: Columna Izquierda + Widget Reserva Derecha -->
     <div class="detail-layout">
+      <!-- COLUMNA IZQUIERDA -->
       <div>
+        <!-- Barra de 4 Atributos Rápidos -->
         <div class="quick-facts-bar">
-          <div class="quick-fact"><span class="quick-fact__label">Duración</span><span class="quick-fact__value">3 horas</span></div>
-          <div class="quick-fact"><span class="quick-fact__label">Recorrido</span><span class="quick-fact__value">A pie · 3 km</span></div>
-          <div class="quick-fact"><span class="quick-fact__label">Grupo</span><span class="quick-fact__value">Máx. 8 personas</span></div>
-          <div class="quick-fact"><span class="quick-fact__label">Idioma</span><span class="quick-fact__value">Español</span></div>
+          <div class="quick-fact">
+            <span class="quick-fact__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </span>
+            <span class="quick-fact__label">Duración</span>
+            <span class="quick-fact__value">3 horas</span>
+          </div>
+
+          <div class="quick-fact">
+            <span class="quick-fact__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M13 4v16"></path>
+                <path d="M17 4v16"></path>
+                <path d="M19 4H9.5a4.5 4.5 0 0 0 0 9H13"></path>
+              </svg>
+            </span>
+            <span class="quick-fact__label">Recorrido</span>
+            <span class="quick-fact__value">A pie · 3 km</span>
+          </div>
+
+          <div class="quick-fact">
+            <span class="quick-fact__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <span class="quick-fact__label">Grupo</span>
+            <span class="quick-fact__value">Máx. 8 personas</span>
+          </div>
+
+          <div class="quick-fact">
+            <span class="quick-fact__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M5 8l6 6"></path>
+                <path d="M4 14l6-6 2-3"></path>
+                <path d="M2 5h12"></path>
+                <path d="M7 2h1"></path>
+                <path d="M22 22l-5-10-5 10"></path>
+                <path d="M14 18h6"></path>
+              </svg>
+            </span>
+            <span class="quick-fact__label">Idioma</span>
+            <span class="quick-fact__value">Español</span>
+          </div>
         </div>
 
-        <section class="detail-block">
-          <h2 class="heading-3">Una mirada local a San Antonio</h2>
-          <p class="text-secondary">
+        <!-- Descripción -->
+        <section class="detail-block" aria-labelledby="mirada-heading">
+          <h2 id="mirada-heading" class="heading-3">Una mirada local a San Antonio</h2>
+          <p class="text-secondary" style="font-size: 0.96rem; line-height: 1.65;">
             Recorre las calles empedradas del barrio más tradicional de Barichara con Lucía, guía local e historiadora. Descubre sus solares floridos, capillas y rincones cotidianos antes de contemplar el cañón y los tejados de tapia pisada desde los miradores al caer la tarde.
+          </p>
+          <p class="text-secondary" style="font-size: 0.92rem; line-height: 1.65;">
+            Incluye guía profesional certificada y recorrido a pie. No incluye entradas a museos privados, comida ni transporte. Dificultad moderada: hay cuestas empedradas y tramos de escalones de piedra labrada. Recomendamos calzado cómodo.
           </p>
         </section>
 
-        <section class="detail-block">
-          <h2 class="heading-3">Tu recorrido, paso a paso</h2>
+        <!-- Itinerario paso a paso -->
+        <section class="detail-block" aria-labelledby="recorrido-heading">
+          <h2 id="recorrido-heading" class="heading-3">Tu recorrido, paso a paso</h2>
           <div class="itinerary-list">
-            <div class="itinerary-step"><span class="badge-time">17:00</span><div class="itinerary-step__content"><h4>Encuentro en el Parque Principal</h4><p class="text-secondary">Presentación del grupo y contexto histórico de Barichara.</p></div></div>
-            <div class="itinerary-step"><span class="badge-time">17:30</span><div class="itinerary-step__content"><h4>Calles y solares de San Antonio</h4><p class="text-secondary">Un paseo por sus plazuelas, talleres de talla en piedra y pequeñas historias locales.</p></div></div>
-            <div class="itinerary-step"><span class="badge-time">18:15</span><div class="itinerary-step__content"><h4>Mirador del Salto del Mico</h4><p class="text-secondary">Vistas de la cordillera y una pausa para disfrutar del atardecer.</p></div></div>
-            <div class="itinerary-step"><span class="badge-time">19:15</span><div class="itinerary-step__content"><h4>Regreso por el Paseo de Santa Bárbara</h4><p class="text-secondary">Últimas paradas junto a la capilla colonial. Fin del recorrido a las 20:00.</p></div></div>
+            <div class="itinerary-step">
+              <span class="badge-time">17:00</span>
+              <div class="itinerary-step__content">
+                <h3>Encuentro en el Parque Principal</h3>
+                <p class="text-secondary">Presentación del grupo y contexto histórico de Barichara.</p>
+              </div>
+            </div>
+
+            <div class="itinerary-step">
+              <span class="badge-time">17:30</span>
+              <div class="itinerary-step__content">
+                <h3>Calles y solares de San Antonio</h3>
+                <p class="text-secondary">Un paseo por sus plazuelas, talleres de talla en piedra y pequeñas historias locales.</p>
+              </div>
+            </div>
+
+            <div class="itinerary-step">
+              <span class="badge-time">18:15</span>
+              <div class="itinerary-step__content">
+                <h3>Mirador del Salto del Mico</h3>
+                <p class="text-secondary">Vistas de la cordillera y una pausa para disfrutar del atardecer.</p>
+              </div>
+            </div>
+
+            <div class="itinerary-step">
+              <span class="badge-time">19:15</span>
+              <div class="itinerary-step__content">
+                <h3>Regreso por el Paseo de Santa Bárbara</h3>
+                <p class="text-secondary">Últimas paradas junto a la capilla colonial. Fin del recorrido a las 20:00.</p>
+              </div>
+            </div>
           </div>
         </section>
 
-        <section class="host-summary-card">
+        <!-- Punto de encuentro + Mapa vectorial -->
+        <section class="detail-block" aria-labelledby="encuentro-heading">
+          <h2 id="encuentro-heading" class="heading-3">Dónde nos encontramos</h2>
+          <p class="text-secondary">Parque Principal, junto a la fuente central · Barichara, Colombia.</p>
+
+          <div class="meeting-map-card" role="img" aria-label="Mapa del punto de encuentro en el Parque Principal de Barichara">
+            <svg viewBox="0 0 800 220" width="100%" height="220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="800" height="220" fill="#EFECE4"/>
+              <polygon points="0,0 190,0 175,85 0,95" fill="#E4E0D5"/>
+              <polygon points="210,0 410,0 390,95 195,88" fill="#E4E0D5"/>
+              <polygon points="430,0 640,0 620,75 415,92" fill="#E4E0D5"/>
+              <polygon points="660,0 800,0 800,80 640,72" fill="#E4E0D5"/>
+              <polygon points="0,115 170,108 160,220 0,220" fill="#E4E0D5"/>
+              <polygon points="190,110 385,112 370,220 180,220" fill="#E4E0D5"/>
+              <polygon points="410,110 615,95 605,220 395,220" fill="#E4E0D5"/>
+              <polygon points="635,95 800,98 800,220 625,220" fill="#E4E0D5"/>
+              <polygon points="205,15 315,15 305,78 200,75" fill="#DCE8DF"/>
+              <polygon points="510,120 605,112 595,195 495,195" fill="#DCE8DF"/>
+              <path d="M 0,195 Q 250,185 450,125 T 800,115" fill="none" stroke="#B9D9CD" stroke-width="18"/>
+              <text x="475" y="42" fill="#59635C" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="0.08em">SAN ANTONIO</text>
+              <text x="72" y="185" fill="#59635C" font-family="Inter, sans-serif" font-size="10" transform="rotate(-7 72 185)">Calle Real del Mirador</text>
+              <g transform="translate(328, 128)">
+                <rect x="-56" y="-52" width="112" height="26" rx="13" fill="#FFFFFF" stroke="#176B55" stroke-width="1.2"/>
+                <text x="0" y="-35" text-anchor="middle" fill="#176B55" font-family="Inter, sans-serif" font-size="11" font-weight="700">Parque Principal</text>
+                <circle cx="0" cy="0" r="16" fill="#176B55"/>
+                <circle cx="0" cy="-2" r="5" fill="#FFFFFF"/>
+              </g>
+            </svg>
+          </div>
+          <p class="text-caption">Llega 10 minutos antes. Lucía llevará una identificación de guía local.</p>
+        </section>
+
+        <!-- Tarjeta del Guía: Lucía Martín -->
+        <section class="host-summary-card" aria-labelledby="guia-card-heading">
           <div class="host-summary-card__top">
             <div class="host-summary-card__profile">
-              <span class="avatar-placeholder avatar-placeholder--lg">
-                <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              <span class="avatar-placeholder avatar-placeholder--lg" role="img" aria-label="Icono de perfil de guía Lucía Martín">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
               </span>
               <div>
-                <h3 class="heading-4">Tu guía: Lucía Martín</h3>
+                <h2 id="guia-card-heading" class="heading-4">Tu guía: Lucía Martín</h2>
                 <p class="text-secondary">Historiadora local · 6 años de experiencia</p>
               </div>
             </div>
-            <span class="badge badge-verified">Verificada</span>
+            <span class="badge badge-verified">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              Verificada
+            </span>
           </div>
           <p class="text-secondary" style="margin-bottom: 1.15rem;">
             Nací en Barichara y me encanta compartir las historias que no aparecen en las guías. Te acompaño a descubrir mi pueblo sin prisas.
           </p>
           <a href="guia.html" class="btn btn-outline btn-sm">Ver perfil de Lucía</a>
         </section>
+
+        <!-- Reseñas de Viajeros -->
+        <section aria-labelledby="resenas-heading">
+          <div class="reviews-header">
+            <h2 id="resenas-heading" class="heading-3">Lo que cuentan los viajeros</h2>
+            <span style="font-size: var(--text-secondary); font-weight: 700; color: var(--color-text-main);">
+              ★ 4,9 · 128 reseñas
+            </span>
+          </div>
+
+          <!-- Reseña 1 -->
+          <article class="review-item">
+            <div class="review-item__top">
+              <div class="review-author">
+                <span class="avatar-placeholder" role="img" aria-label="Icono de perfil de Ana López">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <h3 style="font-size: var(--text-secondary); font-weight: 700;">Ana López</h3>
+                  <span class="text-caption">Octubre de 2026</span>
+                </div>
+              </div>
+              <div class="experience-card__rating">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span class="sr-only">Calificación </span>5,0
+              </div>
+            </div>
+            <p class="text-secondary">
+              Lucía nos enseñó rincones que nunca habríamos encontrado solos. El mirador al atardecer fue el mejor final.
+            </p>
+          </article>
+
+          <!-- Reseña 2 -->
+          <article class="review-item">
+            <div class="review-item__top">
+              <div class="review-author">
+                <span class="avatar-placeholder" role="img" aria-label="Icono de perfil de Diego Pérez">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <h3 style="font-size: var(--text-secondary); font-weight: 700;">Diego Pérez</h3>
+                  <span class="text-caption">Octubre de 2026</span>
+                </div>
+              </div>
+              <div class="experience-card__rating">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span class="sr-only">Calificación </span>5,0
+              </div>
+            </div>
+            <p class="text-secondary">
+              Una ruta muy amena y bien organizada. Se nota cuánto conoce y disfruta su tierra. Totalmente recomendable.
+            </p>
+          </article>
+
+          <div style="margin-top: 1rem;">
+            <a href="guia.html#valoraciones" class="btn btn-outline btn-sm">Ver las 128 reseñas</a>
+          </div>
+        </section>
       </div>
 
-      <aside class="booking-widget">
-        <div class="booking-widget__price">$95.000 COP <span>/ persona</span></div>
+      <!-- COLUMNA DERECHA: WIDGET STICKY DE RESERVA -->
+      <aside class="booking-widget" aria-label="Resumen y reserva de la experiencia">
+        <div class="booking-widget__price">
+          $95.000 COP <span>/ persona</span>
+        </div>
         <p class="booking-widget__sub">Tarifa de adulto · Grupo compartido</p>
+
         <form action="reserva.html" method="get">
-          <div class="price-breakdown">
-            <div class="price-row"><span>$95.000 COP × 2 personas</span><span>$190.000 COP</span></div>
-            <div class="price-row"><span>Gastos de servicio</span><span>$19.000 COP</span></div>
-            <div class="price-row price-row--total"><span>Total (COP)</span><span class="total-amount">$209.000 COP</span></div>
+          <div class="booking-widget__fields">
+            <div class="form-group">
+              <label for="reserva-fecha" class="form-label">Fecha</label>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="reserva-fecha"
+                  name="fecha"
+                  class="form-control"
+                  value="18 nov 2026"
+                  required
+                />
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reserva-horario" class="form-label">Horario</label>
+              <div class="input-wrapper">
+                <select id="reserva-horario" name="horario" class="form-control">
+                  <option value="16:00">16:00 – 19:00</option>
+                  <option value="17:00" selected>17:00 – 20:00</option>
+                  <option value="18:00">18:00 – 21:00</option>
+                </select>
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="reserva-adultos" class="form-label">Personas</label>
+              <div class="input-wrapper">
+                <select id="reserva-adultos" name="personas" class="form-control">
+                  <option value="1">1 adulto</option>
+                  <option value="2" selected>2 adultos</option>
+                  <option value="3">3 adultos</option>
+                  <option value="4">4 adultos</option>
+                </select>
+                <span class="input-icon-right" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
           </div>
-          <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1.15rem;">Reservar</button>
+
+          <div style="margin-bottom: 0.5rem;">
+            <span class="badge badge-verified">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              6 plazas disponibles
+            </span>
+          </div>
+
+          <div class="price-breakdown">
+            <div class="price-row">
+              <span>$95.000 COP × 2 personas</span>
+              <span>$190.000 COP</span>
+            </div>
+            <div class="price-row">
+              <span>Gastos de servicio</span>
+              <span>$19.000 COP</span>
+            </div>
+            <div class="price-row price-row--total">
+              <span>Total (COP)</span>
+              <span class="total-amount">$209.000 COP</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1.15rem;">
+            Reservar
+          </button>
+          <p class="text-caption" style="text-align: center; margin-top: 0.65rem;">
+            Podrás revisar los datos antes de confirmar tu reserva.
+          </p>
         </form>
+
+        <div class="cancellation-note">
+          <h3 style="font-size: var(--text-secondary); font-weight: 700; margin-bottom: 0.25rem;">Cancelación gratuita</h3>
+          <p class="text-caption">
+            Hasta 24 horas antes del inicio. Después, la reserva no es reembolsable. Impuestos incluidos.
+          </p>
+        </div>
       </aside>
     </div>
-    ====================================================================== -->
   </main>
+
+  <!-- Modales ligeros de Galería / Compartir / Guardar -->
+  <div id="modal-galeria" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="galeria-modal-title">
+    <div class="modal-dialog modal-dialog--lg">
+      <div class="modal-header">
+        <h3 id="galeria-modal-title" class="heading-3">Galería: San Antonio y miradores al atardecer (8 espacios)</h3>
+        <a href="#" class="modal-close" aria-label="Cerrar galería">✕</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem;">
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 1"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Panorámica</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 2"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Mirador</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 3"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Grupo guiado</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 4"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Calle colonial</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 5"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Artesanías</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 6"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Camino real</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 7"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Centro histórico</span></div>
+        <div class="media-placeholder" style="height: 140px; border-radius: 8px;" role="img" aria-label="Icono de imagen 8"><span class="media-placeholder__icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></span><span class="media-placeholder__label">Atardecer</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-compartir" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="compartir-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="compartir-title" class="heading-3">Compartir experiencia</h3>
+        <a href="#" class="modal-close" aria-label="Cerrar">✕</a>
+      </div>
+      <p class="text-secondary" style="margin-bottom: 1rem;">Comparte esta ruta en Barichara con tus compañeros de viaje:</p>
+      <div class="form-group">
+        <label for="share-url" class="form-label">Enlace directo</label>
+        <input type="text" id="share-url" class="form-control" value="https://explora.co/barichara/san-antonio-miradores" readonly />
+      </div>
+      <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+        <a href="#" class="btn btn-primary">Listo</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-guardado" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="guardado-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="guardado-title" class="heading-3">Guardado en tus favoritos</h3>
+        <a href="#" class="modal-close" aria-label="Cerrar">✕</a>
+      </div>
+      <div class="alert alert-success">
+        <div>
+          <strong>¡Experiencia guardada!</strong> «San Antonio y miradores al atardecer» se añadió a tu lista de deseos temporal en esta sesión.
+        </div>
+      </div>
+      <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+        <a href="#" class="btn btn-primary">Continuar explorando</a>
+      </div>
+    </div>
+  </div>
 
   <!-- ========================================================================
        FOOTER
@@ -227,7 +610,7 @@
           <h4 class="footer-col__title">Explora</h4>
           <ul class="footer-col__list">
             <li><a href="guia.html">Sobre nosotros</a></li>
-            <li><a href="guia.html">Contacto</a></li>
+            <li><a href="guia.html#modal-contactar">Contacto</a></li>
             <li><a href="experiencia.html">Preguntas frecuentes</a></li>
           </ul>
         </div>
